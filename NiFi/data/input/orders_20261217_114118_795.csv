@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5962,Sokha Chan,Laptop Pro 14,3,4799.97,PAID,2026-12-17 04:41:18
+5963,Dara Roeurm,27-inch 4K Monitor,2,798.0,SHIPPED,2026-12-17 04:41:18
+5964,Piseth Ouk,Noise Cancelling Headphones,1,249.99,PENDING,2026-12-17 04:41:18

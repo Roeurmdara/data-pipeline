@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6460,Dara Roeurm,Mechanical Keyboard,1,89.0,DELIVERED,2026-12-17 04:46:51
+6461,Sokha Chan,Mechanical Keyboard,1,89.0,SHIPPED,2026-12-17 04:46:51
+6462,Bopha Kim,USB-C Docking Station,2,158.0,PAID,2026-12-17 04:46:51

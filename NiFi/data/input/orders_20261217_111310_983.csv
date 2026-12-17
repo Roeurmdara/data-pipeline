@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3439,Bopha Kim,MacBook Air M3,1,1199.0,PAID,2026-12-17 04:13:10
+3440,Sovann Meas,Noise Cancelling Headphones,1,249.99,SHIPPED,2026-12-17 04:13:10
+3441,Sreyneang Tep,iPad Air,2,1198.0,PENDING,2026-12-17 04:13:10

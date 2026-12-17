@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4795,Sovann Meas,iPad Air,2,1198.0,PENDING,2026-12-17 04:28:18
+4796,Nita Sok,Noise Cancelling Headphones,3,749.97,PAID,2026-12-17 04:28:18
+4797,Nita Sok,iPhone 16 Pro,1,1099.0,SHIPPED,2026-12-17 04:28:18

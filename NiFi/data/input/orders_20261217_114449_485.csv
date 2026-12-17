@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6277,Nita Sok,Laptop Pro 14,1,1599.99,SHIPPED,2026-12-17 04:44:49
+6278,Bopha Kim,Noise Cancelling Headphones,1,249.99,PENDING,2026-12-17 04:44:49
+6279,Rithy Keo,USB-C Docking Station,3,237.0,PENDING,2026-12-17 04:44:49

@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4204,Sokha Chan,MacBook Air M3,3,3597.0,PENDING,2026-12-17 04:21:42
+4205,Vanna Lim,Noise Cancelling Headphones,2,499.98,SHIPPED,2026-12-17 04:21:42
+4206,Sokha Chan,27-inch 4K Monitor,1,399.0,PENDING,2026-12-17 04:21:42

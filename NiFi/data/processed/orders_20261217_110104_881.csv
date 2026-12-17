@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2353,Vanna Lim,iPad Air,3,1797.0,PAID,2026-12-17 04:01:04
+2354,Bopha Kim,iPad Air,1,599.0,PAID,2026-12-17 04:01:04
+2355,Rithy Keo,USB-C Docking Station,2,158.0,PENDING,2026-12-17 04:01:04

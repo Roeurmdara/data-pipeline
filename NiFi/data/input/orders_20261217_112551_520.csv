@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4576,Sovann Meas,iPhone 16 Pro,2,2198.0,PAID,2026-12-17 04:25:51
+4577,Piseth Ouk,Mechanical Keyboard,1,89.0,SHIPPED,2026-12-17 04:25:51
+4578,Sreyneang Tep,Mechanical Keyboard,1,89.0,DELIVERED,2026-12-17 04:25:51

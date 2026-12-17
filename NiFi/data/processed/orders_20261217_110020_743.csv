@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2287,Sokha Chan,iPad Air,1,599.0,DELIVERED,2026-12-17 04:00:20
+2288,Sokha Chan,iPhone 16 Pro,1,1099.0,SHIPPED,2026-12-17 04:00:20
+2289,Bopha Kim,USB-C Docking Station,4,316.0,PAID,2026-12-17 04:00:20

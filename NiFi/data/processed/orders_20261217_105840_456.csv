@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2137,Vanna Lim,Laptop Pro 14,2,3199.98,PAID,2026-12-17 03:58:40
+2138,Vanna Lim,27-inch 4K Monitor,1,399.0,PAID,2026-12-17 03:58:40
+2139,Rithy Keo,USB-C Docking Station,2,158.0,DELIVERED,2026-12-17 03:58:40

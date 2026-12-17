@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6652,Sokha Chan,Noise Cancelling Headphones,2,499.98,PENDING,2026-12-17 04:49:00
+6653,Dara Roeurm,MacBook Air M3,2,2398.0,SHIPPED,2026-12-17 04:49:00
+6654,Sokha Chan,MacBook Air M3,3,3597.0,PAID,2026-12-17 04:49:00

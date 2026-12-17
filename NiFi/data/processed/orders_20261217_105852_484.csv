@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2155,Bopha Kim,MacBook Air M3,1,1199.0,PAID,2026-12-17 03:58:52
+2156,Bopha Kim,External SSD 1TB,3,329.97,PENDING,2026-12-17 03:58:52
+2157,Sokha Chan,MacBook Air M3,4,4796.0,SHIPPED,2026-12-17 03:58:52

@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5293,Nita Sok,Laptop Pro 14,2,3199.98,DELIVERED,2026-12-17 04:33:51
+5294,Piseth Ouk,iPad Air,4,2396.0,PENDING,2026-12-17 04:33:51
+5295,Sokha Chan,MacBook Air M3,1,1199.0,PAID,2026-12-17 04:33:51

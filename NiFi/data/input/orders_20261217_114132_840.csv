@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5983,Sokha Chan,USB-C Docking Station,2,158.0,PENDING,2026-12-17 04:41:32
+5984,Dara Roeurm,Laptop Pro 14,1,1599.99,PENDING,2026-12-17 04:41:32
+5985,Vanna Lim,USB-C Docking Station,2,158.0,PAID,2026-12-17 04:41:32

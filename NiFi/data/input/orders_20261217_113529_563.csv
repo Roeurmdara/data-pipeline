@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5440,Rithy Keo,iPhone 16 Pro,2,2198.0,PAID,2026-12-17 04:35:29
+5441,Rithy Keo,Mechanical Keyboard,1,89.0,SHIPPED,2026-12-17 04:35:29
+5442,Bopha Kim,Laptop Pro 14,3,4799.97,PAID,2026-12-17 04:35:29

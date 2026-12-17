@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5323,Bopha Kim,External SSD 1TB,1,109.99,SHIPPED,2026-12-17 04:34:11
+5324,Nita Sok,iPhone 16 Pro,2,2198.0,PAID,2026-12-17 04:34:11
+5325,Rithy Keo,USB-C Docking Station,3,237.0,DELIVERED,2026-12-17 04:34:11

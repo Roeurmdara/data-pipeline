@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2035,Piseth Ouk,External SSD 1TB,2,219.98,PAID,2026-12-17 03:57:32
+2036,Sreyneang Tep,MacBook Air M3,1,1199.0,PENDING,2026-12-17 03:57:32
+2037,Maly Heng,External SSD 1TB,1,109.99,PENDING,2026-12-17 03:57:32

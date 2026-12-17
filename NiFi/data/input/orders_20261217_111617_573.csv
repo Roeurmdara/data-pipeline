@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3718,Vanna Lim,Laptop Pro 14,1,1599.99,SHIPPED,2026-12-17 04:16:17
+3719,Piseth Ouk,Mechanical Keyboard,1,89.0,DELIVERED,2026-12-17 04:16:17
+3720,Bopha Kim,USB-C Docking Station,4,316.0,DELIVERED,2026-12-17 04:16:17

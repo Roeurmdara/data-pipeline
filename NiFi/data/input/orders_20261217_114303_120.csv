@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6118,Dara Roeurm,MacBook Air M3,1,1199.0,PAID,2026-12-17 04:43:03
+6119,Rithy Keo,iPhone 16 Pro,1,1099.0,SHIPPED,2026-12-17 04:43:03
+6120,Bopha Kim,USB-C Docking Station,2,158.0,DELIVERED,2026-12-17 04:43:03

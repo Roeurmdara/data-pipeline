@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3964,Rithy Keo,Laptop Pro 14,4,6399.96,DELIVERED,2026-12-17 04:19:02
+3965,Sokha Chan,iPhone 16 Pro,3,3297.0,DELIVERED,2026-12-17 04:19:02
+3966,Rithy Keo,iPad Air,1,599.0,PAID,2026-12-17 04:19:02

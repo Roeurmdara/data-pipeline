@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4333,Piseth Ouk,USB-C Docking Station,4,316.0,PAID,2026-12-17 04:23:08
+4334,Sokha Chan,MacBook Air M3,1,1199.0,SHIPPED,2026-12-17 04:23:08
+4335,Rithy Keo,Webcam 4K,1,119.5,PAID,2026-12-17 04:23:08

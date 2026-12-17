@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4174,Bopha Kim,iPhone 16 Pro,2,2198.0,PENDING,2026-12-17 04:21:22
+4175,Piseth Ouk,27-inch 4K Monitor,2,798.0,DELIVERED,2026-12-17 04:21:22
+4176,Dara Roeurm,27-inch 4K Monitor,1,399.0,PAID,2026-12-17 04:21:22

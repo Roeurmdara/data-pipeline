@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6625,Nita Sok,Laptop Pro 14,1,1599.99,SHIPPED,2026-12-17 04:48:42
+6626,Dara Roeurm,iPhone 16 Pro,1,1099.0,PAID,2026-12-17 04:48:42
+6627,Nita Sok,iPhone 16 Pro,2,2198.0,PENDING,2026-12-17 04:48:42

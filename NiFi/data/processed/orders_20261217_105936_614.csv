@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2221,Bopha Kim,MacBook Air M3,4,4796.0,PAID,2026-12-17 03:59:36
+2222,Nita Sok,Mechanical Keyboard,4,356.0,PAID,2026-12-17 03:59:36
+2223,Dara Roeurm,Noise Cancelling Headphones,1,249.99,PAID,2026-12-17 03:59:36

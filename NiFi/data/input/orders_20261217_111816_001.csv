@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3895,Maly Heng,MacBook Air M3,2,2398.0,PENDING,2026-12-17 04:18:16
+3896,Dara Roeurm,27-inch 4K Monitor,1,399.0,DELIVERED,2026-12-17 04:18:16
+3897,Dara Roeurm,External SSD 1TB,1,109.99,PAID,2026-12-17 04:18:16

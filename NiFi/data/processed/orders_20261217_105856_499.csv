@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2161,Vanna Lim,USB-C Docking Station,2,158.0,PENDING,2026-12-17 03:58:56
+2162,Sovann Meas,MacBook Air M3,1,1199.0,PAID,2026-12-17 03:58:56
+2163,Dara Roeurm,iPhone 16 Pro,1,1099.0,PENDING,2026-12-17 03:58:56

@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4024,Sokha Chan,USB-C Docking Station,2,158.0,PENDING,2026-12-17 04:19:42
+4025,Sreyneang Tep,27-inch 4K Monitor,3,1197.0,SHIPPED,2026-12-17 04:19:42
+4026,Vanna Lim,Webcam 4K,1,119.5,PAID,2026-12-17 04:19:42

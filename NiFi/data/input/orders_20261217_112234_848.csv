@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4282,Piseth Ouk,External SSD 1TB,3,329.97,PENDING,2026-12-17 04:22:34
+4283,Rithy Keo,Noise Cancelling Headphones,1,249.99,SHIPPED,2026-12-17 04:22:34
+4284,Vanna Lim,Webcam 4K,1,119.5,PENDING,2026-12-17 04:22:34

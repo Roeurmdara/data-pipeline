@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4486,Nita Sok,Laptop Pro 14,2,3199.98,SHIPPED,2026-12-17 04:24:51
+4487,Nita Sok,USB-C Docking Station,1,79.0,PAID,2026-12-17 04:24:51
+4488,Maly Heng,Noise Cancelling Headphones,3,749.97,PAID,2026-12-17 04:24:51

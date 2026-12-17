@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6169,Sreyneang Tep,Laptop Pro 14,1,1599.99,SHIPPED,2026-12-17 04:43:37
+6170,Vanna Lim,External SSD 1TB,1,109.99,PENDING,2026-12-17 04:43:37
+6171,Rithy Keo,External SSD 1TB,1,109.99,SHIPPED,2026-12-17 04:43:37

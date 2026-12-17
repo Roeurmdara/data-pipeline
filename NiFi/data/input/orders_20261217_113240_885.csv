@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5188,Bopha Kim,Mechanical Keyboard,1,89.0,PAID,2026-12-17 04:32:40
+5189,Sovann Meas,USB-C Docking Station,1,79.0,PENDING,2026-12-17 04:32:40
+5190,Vanna Lim,Webcam 4K,4,478.0,PENDING,2026-12-17 04:32:40

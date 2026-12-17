@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2422,Bopha Kim,MacBook Air M3,1,1199.0,PENDING,2026-12-17 04:01:51
+2423,Rithy Keo,iPhone 16 Pro,1,1099.0,PAID,2026-12-17 04:01:51
+2424,Nita Sok,External SSD 1TB,1,109.99,PAID,2026-12-17 04:01:51

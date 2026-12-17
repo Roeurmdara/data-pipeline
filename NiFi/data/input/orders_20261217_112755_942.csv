@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4762,Nita Sok,Laptop Pro 14,1,1599.99,PAID,2026-12-17 04:27:55
+4763,Sovann Meas,External SSD 1TB,1,109.99,SHIPPED,2026-12-17 04:27:55
+4764,Maly Heng,Noise Cancelling Headphones,1,249.99,PENDING,2026-12-17 04:27:55

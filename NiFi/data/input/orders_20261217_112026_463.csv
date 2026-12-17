@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4090,Rithy Keo,Laptop Pro 14,2,3199.98,PENDING,2026-12-17 04:20:26
+4091,Vanna Lim,iPhone 16 Pro,2,2198.0,SHIPPED,2026-12-17 04:20:26
+4092,Piseth Ouk,Mechanical Keyboard,2,178.0,PAID,2026-12-17 04:20:26

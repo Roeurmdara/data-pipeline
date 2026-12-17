@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5614,Vanna Lim,27-inch 4K Monitor,4,1596.0,PAID,2026-12-17 04:37:25
+5615,Rithy Keo,iPhone 16 Pro,1,1099.0,SHIPPED,2026-12-17 04:37:25
+5616,Rithy Keo,Mechanical Keyboard,1,89.0,DELIVERED,2026-12-17 04:37:25

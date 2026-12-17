@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6202,Sovann Meas,Webcam 4K,1,119.5,PENDING,2026-12-17 04:43:59
+6203,Vanna Lim,Noise Cancelling Headphones,1,249.99,DELIVERED,2026-12-17 04:43:59
+6204,Dara Roeurm,Webcam 4K,4,478.0,PENDING,2026-12-17 04:43:59

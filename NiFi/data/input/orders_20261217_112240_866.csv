@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4291,Maly Heng,Noise Cancelling Headphones,1,249.99,PENDING,2026-12-17 04:22:40
+4292,Nita Sok,Mechanical Keyboard,1,89.0,SHIPPED,2026-12-17 04:22:40
+4293,Rithy Keo,Webcam 4K,4,478.0,DELIVERED,2026-12-17 04:22:40

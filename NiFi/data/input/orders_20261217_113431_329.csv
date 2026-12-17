@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5353,Sokha Chan,Webcam 4K,3,358.5,PENDING,2026-12-17 04:34:31
+5354,Sovann Meas,USB-C Docking Station,1,79.0,PENDING,2026-12-17 04:34:31
+5355,Maly Heng,External SSD 1TB,1,109.99,PAID,2026-12-17 04:34:31

@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5950,Sokha Chan,27-inch 4K Monitor,1,399.0,SHIPPED,2026-12-17 04:41:10
+5951,Rithy Keo,Noise Cancelling Headphones,3,749.97,PAID,2026-12-17 04:41:10
+5952,Nita Sok,iPhone 16 Pro,4,4396.0,PENDING,2026-12-17 04:41:10

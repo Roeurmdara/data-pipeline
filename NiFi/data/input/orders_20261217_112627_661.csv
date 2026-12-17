@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4630,Bopha Kim,MacBook Air M3,2,2398.0,PENDING,2026-12-17 04:26:27
+4631,Sreyneang Tep,Mechanical Keyboard,2,178.0,PAID,2026-12-17 04:26:27
+4632,Sovann Meas,MacBook Air M3,2,2398.0,PENDING,2026-12-17 04:26:27

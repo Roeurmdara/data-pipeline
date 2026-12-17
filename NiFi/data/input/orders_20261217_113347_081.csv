@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5287,Dara Roeurm,USB-C Docking Station,2,158.0,PAID,2026-12-17 04:33:47
+5288,Piseth Ouk,Webcam 4K,4,478.0,PENDING,2026-12-17 04:33:47
+5289,Sokha Chan,Webcam 4K,1,119.5,PAID,2026-12-17 04:33:47

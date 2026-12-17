@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4573,Vanna Lim,27-inch 4K Monitor,1,399.0,PENDING,2026-12-17 04:25:49
+4574,Sreyneang Tep,Noise Cancelling Headphones,2,499.98,SHIPPED,2026-12-17 04:25:49
+4575,Piseth Ouk,External SSD 1TB,2,219.98,SHIPPED,2026-12-17 04:25:49

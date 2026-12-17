@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5443,Rithy Keo,iPhone 16 Pro,1,1099.0,PAID,2026-12-17 04:35:31
+5444,Dara Roeurm,iPad Air,2,1198.0,PENDING,2026-12-17 04:35:31
+5445,Sreyneang Tep,External SSD 1TB,1,109.99,PAID,2026-12-17 04:35:31

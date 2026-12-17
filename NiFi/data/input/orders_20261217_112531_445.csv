@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4546,Vanna Lim,Noise Cancelling Headphones,2,499.98,PENDING,2026-12-17 04:25:31
+4547,Maly Heng,Webcam 4K,2,239.0,PAID,2026-12-17 04:25:31
+4548,Sreyneang Tep,Laptop Pro 14,1,1599.99,SHIPPED,2026-12-17 04:25:31

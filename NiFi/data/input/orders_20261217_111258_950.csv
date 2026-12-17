@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3421,Maly Heng,iPhone 16 Pro,2,2198.0,DELIVERED,2026-12-17 04:12:58
+3422,Nita Sok,Webcam 4K,2,239.0,SHIPPED,2026-12-17 04:12:58
+3423,Piseth Ouk,Laptop Pro 14,1,1599.99,PENDING,2026-12-17 04:12:58

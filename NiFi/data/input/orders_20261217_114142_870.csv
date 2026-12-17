@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5998,Sokha Chan,iPad Air,1,599.0,SHIPPED,2026-12-17 04:41:42
+5999,Piseth Ouk,MacBook Air M3,1,1199.0,SHIPPED,2026-12-17 04:41:42
+6000,Piseth Ouk,Webcam 4K,1,119.5,PENDING,2026-12-17 04:41:42

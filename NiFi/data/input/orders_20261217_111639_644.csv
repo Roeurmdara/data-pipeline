@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3751,Rithy Keo,Noise Cancelling Headphones,2,499.98,SHIPPED,2026-12-17 04:16:39
+3752,Dara Roeurm,External SSD 1TB,1,109.99,PAID,2026-12-17 04:16:39
+3753,Vanna Lim,Noise Cancelling Headphones,2,499.98,PENDING,2026-12-17 04:16:39

@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6445,Dara Roeurm,MacBook Air M3,2,2398.0,SHIPPED,2026-12-17 04:46:41
+6446,Sovann Meas,27-inch 4K Monitor,2,798.0,PENDING,2026-12-17 04:46:41
+6447,Vanna Lim,Webcam 4K,3,358.5,PAID,2026-12-17 04:46:41

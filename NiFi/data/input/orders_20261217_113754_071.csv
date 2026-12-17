@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5656,Nita Sok,Noise Cancelling Headphones,3,749.97,SHIPPED,2026-12-17 04:37:54
+5657,Dara Roeurm,Webcam 4K,4,478.0,PENDING,2026-12-17 04:37:54
+5658,Nita Sok,USB-C Docking Station,1,79.0,PAID,2026-12-17 04:37:54

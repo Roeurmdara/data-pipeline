@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2416,Vanna Lim,iPhone 16 Pro,1,1099.0,PENDING,2026-12-17 04:01:46
+2417,Piseth Ouk,Noise Cancelling Headphones,1,249.99,PAID,2026-12-17 04:01:46
+2418,Sokha Chan,iPhone 16 Pro,4,4396.0,SHIPPED,2026-12-17 04:01:46

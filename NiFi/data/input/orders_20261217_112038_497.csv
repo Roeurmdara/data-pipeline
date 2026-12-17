@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4108,Vanna Lim,iPad Air,1,599.0,SHIPPED,2026-12-17 04:20:38
+4109,Sovann Meas,External SSD 1TB,1,109.99,PENDING,2026-12-17 04:20:38
+4110,Sreyneang Tep,MacBook Air M3,4,4796.0,PAID,2026-12-17 04:20:38

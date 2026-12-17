@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6544,Vanna Lim,External SSD 1TB,2,219.98,PAID,2026-12-17 04:47:48
+6545,Piseth Ouk,USB-C Docking Station,1,79.0,PAID,2026-12-17 04:47:48
+6546,Bopha Kim,External SSD 1TB,1,109.99,PENDING,2026-12-17 04:47:48

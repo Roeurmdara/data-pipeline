@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3703,Sokha Chan,Laptop Pro 14,4,6399.96,PAID,2026-12-17 04:16:07
+3704,Bopha Kim,Webcam 4K,1,119.5,PAID,2026-12-17 04:16:07
+3705,Nita Sok,iPhone 16 Pro,4,4396.0,PENDING,2026-12-17 04:16:07

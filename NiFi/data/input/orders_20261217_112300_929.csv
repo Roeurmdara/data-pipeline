@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4321,Dara Roeurm,MacBook Air M3,1,1199.0,SHIPPED,2026-12-17 04:23:00
+4322,Sokha Chan,Laptop Pro 14,2,3199.98,PAID,2026-12-17 04:23:00
+4323,Maly Heng,MacBook Air M3,1,1199.0,SHIPPED,2026-12-17 04:23:00

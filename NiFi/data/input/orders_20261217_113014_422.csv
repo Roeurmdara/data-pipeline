@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4969,Nita Sok,USB-C Docking Station,2,158.0,PAID,2026-12-17 04:30:14
+4970,Bopha Kim,iPhone 16 Pro,4,4396.0,PENDING,2026-12-17 04:30:14
+4971,Sokha Chan,MacBook Air M3,3,3597.0,PAID,2026-12-17 04:30:14

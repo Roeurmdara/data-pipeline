@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3469,Piseth Ouk,USB-C Docking Station,1,79.0,SHIPPED,2026-12-17 04:13:31
+3470,Rithy Keo,Mechanical Keyboard,1,89.0,PENDING,2026-12-17 04:13:31
+3471,Sokha Chan,Laptop Pro 14,1,1599.99,PENDING,2026-12-17 04:13:31

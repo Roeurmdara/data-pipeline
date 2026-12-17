@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4501,Dara Roeurm,External SSD 1TB,4,439.96,PENDING,2026-12-17 04:25:01
+4502,Vanna Lim,MacBook Air M3,1,1199.0,PENDING,2026-12-17 04:25:01
+4503,Bopha Kim,Laptop Pro 14,2,3199.98,PAID,2026-12-17 04:25:01

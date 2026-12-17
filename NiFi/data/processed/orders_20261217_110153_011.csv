@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2425,Sreyneang Tep,External SSD 1TB,1,109.99,PAID,2026-12-17 04:01:53
+2426,Piseth Ouk,iPhone 16 Pro,1,1099.0,SHIPPED,2026-12-17 04:01:53
+2427,Rithy Keo,Mechanical Keyboard,3,267.0,PAID,2026-12-17 04:01:53

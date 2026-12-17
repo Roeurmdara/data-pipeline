@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3922,Bopha Kim,Noise Cancelling Headphones,1,249.99,DELIVERED,2026-12-17 04:18:34
+3923,Nita Sok,MacBook Air M3,2,2398.0,PAID,2026-12-17 04:18:34
+3924,Dara Roeurm,Webcam 4K,1,119.5,PAID,2026-12-17 04:18:34

@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5008,Vanna Lim,iPad Air,1,599.0,SHIPPED,2026-12-17 04:30:40
+5009,Piseth Ouk,USB-C Docking Station,1,79.0,PENDING,2026-12-17 04:30:40
+5010,Bopha Kim,MacBook Air M3,2,2398.0,PAID,2026-12-17 04:30:40

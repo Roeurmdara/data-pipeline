@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6331,Bopha Kim,External SSD 1TB,1,109.99,DELIVERED,2026-12-17 04:45:25
+6332,Sovann Meas,Webcam 4K,1,119.5,PENDING,2026-12-17 04:45:25
+6333,Dara Roeurm,Webcam 4K,1,119.5,PAID,2026-12-17 04:45:25

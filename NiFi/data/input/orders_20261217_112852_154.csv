@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4846,Sovann Meas,USB-C Docking Station,2,158.0,DELIVERED,2026-12-17 04:28:52
+4847,Sovann Meas,Noise Cancelling Headphones,1,249.99,PENDING,2026-12-17 04:28:52
+4848,Nita Sok,MacBook Air M3,1,1199.0,SHIPPED,2026-12-17 04:28:52

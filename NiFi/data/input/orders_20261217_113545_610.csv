@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5464,Nita Sok,MacBook Air M3,2,2398.0,SHIPPED,2026-12-17 04:35:45
+5465,Nita Sok,Webcam 4K,2,239.0,PAID,2026-12-17 04:35:45
+5466,Sokha Chan,iPhone 16 Pro,4,4396.0,PAID,2026-12-17 04:35:45

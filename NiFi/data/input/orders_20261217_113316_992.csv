@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5242,Vanna Lim,27-inch 4K Monitor,1,399.0,DELIVERED,2026-12-17 04:33:16
+5243,Sovann Meas,iPad Air,1,599.0,DELIVERED,2026-12-17 04:33:16
+5244,Nita Sok,iPad Air,3,1797.0,PAID,2026-12-17 04:33:16

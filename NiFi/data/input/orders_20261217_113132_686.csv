@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5086,Sokha Chan,iPad Air,3,1797.0,DELIVERED,2026-12-17 04:31:32
+5087,Maly Heng,Laptop Pro 14,1,1599.99,PAID,2026-12-17 04:31:32
+5088,Sovann Meas,iPhone 16 Pro,2,2198.0,SHIPPED,2026-12-17 04:31:32

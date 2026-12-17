@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5284,Maly Heng,27-inch 4K Monitor,2,798.0,PAID,2026-12-17 04:33:45
+5285,Nita Sok,27-inch 4K Monitor,2,798.0,SHIPPED,2026-12-17 04:33:45
+5286,Sovann Meas,27-inch 4K Monitor,1,399.0,DELIVERED,2026-12-17 04:33:45

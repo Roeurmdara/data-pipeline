@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6235,Sokha Chan,Laptop Pro 14,2,3199.98,PAID,2026-12-17 04:44:21
+6236,Rithy Keo,Laptop Pro 14,2,3199.98,DELIVERED,2026-12-17 04:44:21
+6237,Vanna Lim,USB-C Docking Station,1,79.0,PAID,2026-12-17 04:44:21

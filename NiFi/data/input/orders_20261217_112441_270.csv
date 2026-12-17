@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4471,Rithy Keo,MacBook Air M3,1,1199.0,PENDING,2026-12-17 04:24:41
+4472,Vanna Lim,iPad Air,3,1797.0,PAID,2026-12-17 04:24:41
+4473,Bopha Kim,USB-C Docking Station,1,79.0,PENDING,2026-12-17 04:24:41

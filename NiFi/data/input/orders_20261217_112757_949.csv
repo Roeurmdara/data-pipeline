@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4765,Vanna Lim,Laptop Pro 14,3,4799.97,SHIPPED,2026-12-17 04:27:57
+4766,Dara Roeurm,External SSD 1TB,1,109.99,SHIPPED,2026-12-17 04:27:57
+4767,Sokha Chan,iPhone 16 Pro,3,3297.0,PAID,2026-12-17 04:27:57

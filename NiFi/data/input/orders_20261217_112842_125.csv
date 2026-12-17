@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4831,Bopha Kim,Mechanical Keyboard,4,356.0,PENDING,2026-12-17 04:28:42
+4832,Vanna Lim,USB-C Docking Station,1,79.0,SHIPPED,2026-12-17 04:28:42
+4833,Sokha Chan,27-inch 4K Monitor,1,399.0,PENDING,2026-12-17 04:28:42

@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5455,Sovann Meas,iPad Air,1,599.0,SHIPPED,2026-12-17 04:35:39
+5456,Sokha Chan,Mechanical Keyboard,1,89.0,PENDING,2026-12-17 04:35:39
+5457,Sokha Chan,Mechanical Keyboard,3,267.0,PAID,2026-12-17 04:35:39

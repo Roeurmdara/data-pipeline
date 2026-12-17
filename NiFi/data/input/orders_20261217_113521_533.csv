@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5428,Bopha Kim,27-inch 4K Monitor,1,399.0,PAID,2026-12-17 04:35:21
+5429,Dara Roeurm,iPad Air,1,599.0,SHIPPED,2026-12-17 04:35:21
+5430,Bopha Kim,27-inch 4K Monitor,3,1197.0,SHIPPED,2026-12-17 04:35:21

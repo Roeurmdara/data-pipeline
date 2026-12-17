@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3415,Maly Heng,MacBook Air M3,4,4796.0,PAID,2026-12-17 04:12:54
+3416,Rithy Keo,iPhone 16 Pro,1,1099.0,PENDING,2026-12-17 04:12:54
+3417,Sreyneang Tep,27-inch 4K Monitor,2,798.0,DELIVERED,2026-12-17 04:12:54

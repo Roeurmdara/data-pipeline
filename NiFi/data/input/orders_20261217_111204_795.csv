@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3340,Sreyneang Tep,External SSD 1TB,1,109.99,SHIPPED,2026-12-17 04:12:04
+3341,Dara Roeurm,Laptop Pro 14,3,4799.97,PAID,2026-12-17 04:12:04
+3342,Dara Roeurm,USB-C Docking Station,1,79.0,PAID,2026-12-17 04:12:04

@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6133,Sovann Meas,Webcam 4K,2,239.0,PENDING,2026-12-17 04:43:13
+6134,Vanna Lim,Webcam 4K,1,119.5,SHIPPED,2026-12-17 04:43:13
+6135,Vanna Lim,Mechanical Keyboard,1,89.0,PENDING,2026-12-17 04:43:13

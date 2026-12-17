@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4975,Bopha Kim,External SSD 1TB,1,109.99,SHIPPED,2026-12-17 04:30:18
+4976,Nita Sok,Webcam 4K,2,239.0,PENDING,2026-12-17 04:30:18
+4977,Dara Roeurm,Laptop Pro 14,2,3199.98,PAID,2026-12-17 04:30:18

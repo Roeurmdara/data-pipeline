@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3343,Sokha Chan,Mechanical Keyboard,1,89.0,SHIPPED,2026-12-17 04:12:06
+3344,Sreyneang Tep,iPad Air,1,599.0,PAID,2026-12-17 04:12:06
+3345,Vanna Lim,Mechanical Keyboard,1,89.0,PAID,2026-12-17 04:12:06

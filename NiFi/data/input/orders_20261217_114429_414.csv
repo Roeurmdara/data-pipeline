@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6247,Bopha Kim,Webcam 4K,3,358.5,DELIVERED,2026-12-17 04:44:29
+6248,Bopha Kim,External SSD 1TB,1,109.99,PENDING,2026-12-17 04:44:29
+6249,Piseth Ouk,MacBook Air M3,1,1199.0,DELIVERED,2026-12-17 04:44:29

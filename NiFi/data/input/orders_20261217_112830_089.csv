@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4813,Sokha Chan,MacBook Air M3,1,1199.0,PENDING,2026-12-17 04:28:30
+4814,Vanna Lim,USB-C Docking Station,1,79.0,PAID,2026-12-17 04:28:30
+4815,Dara Roeurm,Noise Cancelling Headphones,1,249.99,PAID,2026-12-17 04:28:30

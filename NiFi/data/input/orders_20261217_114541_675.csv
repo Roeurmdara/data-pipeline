@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6355,Sovann Meas,iPhone 16 Pro,1,1099.0,SHIPPED,2026-12-17 04:45:41
+6356,Nita Sok,External SSD 1TB,1,109.99,SHIPPED,2026-12-17 04:45:41
+6357,Piseth Ouk,External SSD 1TB,2,219.98,PAID,2026-12-17 04:45:41

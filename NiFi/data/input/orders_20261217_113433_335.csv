@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5356,Piseth Ouk,Webcam 4K,1,119.5,SHIPPED,2026-12-17 04:34:33
+5357,Vanna Lim,27-inch 4K Monitor,1,399.0,PENDING,2026-12-17 04:34:33
+5358,Sokha Chan,MacBook Air M3,2,2398.0,PAID,2026-12-17 04:34:33

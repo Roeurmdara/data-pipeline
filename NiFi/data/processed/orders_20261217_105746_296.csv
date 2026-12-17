@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2056,Maly Heng,27-inch 4K Monitor,1,399.0,PAID,2026-12-17 03:57:46
+2057,Rithy Keo,27-inch 4K Monitor,1,399.0,PAID,2026-12-17 03:57:46
+2058,Sovann Meas,Laptop Pro 14,3,4799.97,SHIPPED,2026-12-17 03:57:46

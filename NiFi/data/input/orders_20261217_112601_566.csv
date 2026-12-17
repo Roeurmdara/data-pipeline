@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4591,Piseth Ouk,Mechanical Keyboard,2,178.0,SHIPPED,2026-12-17 04:26:01
+4592,Rithy Keo,External SSD 1TB,1,109.99,PAID,2026-12-17 04:26:01
+4593,Nita Sok,USB-C Docking Station,3,237.0,PENDING,2026-12-17 04:26:01

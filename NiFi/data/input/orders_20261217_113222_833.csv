@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5161,Dara Roeurm,iPhone 16 Pro,1,1099.0,SHIPPED,2026-12-17 04:32:22
+5162,Sokha Chan,Mechanical Keyboard,1,89.0,PAID,2026-12-17 04:32:22
+5163,Vanna Lim,External SSD 1TB,2,219.98,PAID,2026-12-17 04:32:22

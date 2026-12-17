@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5698,Bopha Kim,USB-C Docking Station,1,79.0,PAID,2026-12-17 04:38:22
+5699,Vanna Lim,Mechanical Keyboard,1,89.0,PENDING,2026-12-17 04:38:22
+5700,Sovann Meas,iPhone 16 Pro,1,1099.0,PENDING,2026-12-17 04:38:22

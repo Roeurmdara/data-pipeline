@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5827,Sreyneang Tep,Laptop Pro 14,2,3199.98,PENDING,2026-12-17 04:39:48
+5828,Maly Heng,Noise Cancelling Headphones,1,249.99,PENDING,2026-12-17 04:39:48
+5829,Sreyneang Tep,Mechanical Keyboard,4,356.0,DELIVERED,2026-12-17 04:39:48

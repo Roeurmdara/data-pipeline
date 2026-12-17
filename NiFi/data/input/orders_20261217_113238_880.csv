@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5185,Maly Heng,iPhone 16 Pro,2,2198.0,PENDING,2026-12-17 04:32:38
+5186,Vanna Lim,iPhone 16 Pro,2,2198.0,PAID,2026-12-17 04:32:38
+5187,Nita Sok,Webcam 4K,1,119.5,PAID,2026-12-17 04:32:38

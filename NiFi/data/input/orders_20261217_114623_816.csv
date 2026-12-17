@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6418,Vanna Lim,Webcam 4K,4,478.0,DELIVERED,2026-12-17 04:46:23
+6419,Piseth Ouk,Webcam 4K,3,358.5,PENDING,2026-12-17 04:46:23
+6420,Dara Roeurm,Laptop Pro 14,2,3199.98,PAID,2026-12-17 04:46:23

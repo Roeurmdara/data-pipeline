@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2524,Piseth Ouk,MacBook Air M3,1,1199.0,SHIPPED,2026-12-17 04:02:59
+2525,Sreyneang Tep,USB-C Docking Station,1,79.0,PENDING,2026-12-17 04:02:59
+2526,Piseth Ouk,External SSD 1TB,4,439.96,DELIVERED,2026-12-17 04:02:59

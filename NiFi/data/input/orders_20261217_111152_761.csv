@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3322,Sokha Chan,iPhone 16 Pro,1,1099.0,SHIPPED,2026-12-17 04:11:52
+3323,Piseth Ouk,iPhone 16 Pro,3,3297.0,PENDING,2026-12-17 04:11:52
+3324,Maly Heng,Mechanical Keyboard,1,89.0,PAID,2026-12-17 04:11:52

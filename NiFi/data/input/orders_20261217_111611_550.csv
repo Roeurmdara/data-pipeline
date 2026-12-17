@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3709,Bopha Kim,27-inch 4K Monitor,1,399.0,PENDING,2026-12-17 04:16:11
+3710,Nita Sok,27-inch 4K Monitor,1,399.0,PAID,2026-12-17 04:16:11
+3711,Dara Roeurm,External SSD 1TB,3,329.97,PAID,2026-12-17 04:16:11

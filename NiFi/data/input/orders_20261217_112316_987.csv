@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4345,Sokha Chan,Mechanical Keyboard,2,178.0,PAID,2026-12-17 04:23:16
+4346,Sovann Meas,Mechanical Keyboard,1,89.0,SHIPPED,2026-12-17 04:23:16
+4347,Dara Roeurm,27-inch 4K Monitor,2,798.0,SHIPPED,2026-12-17 04:23:16

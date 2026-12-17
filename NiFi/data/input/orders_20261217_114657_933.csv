@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6469,Piseth Ouk,iPad Air,3,1797.0,PENDING,2026-12-17 04:46:57
+6470,Sreyneang Tep,Webcam 4K,3,358.5,PAID,2026-12-17 04:46:57
+6471,Maly Heng,MacBook Air M3,1,1199.0,PENDING,2026-12-17 04:46:57

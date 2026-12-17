@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4987,Bopha Kim,External SSD 1TB,1,109.99,DELIVERED,2026-12-17 04:30:26
+4988,Sokha Chan,Noise Cancelling Headphones,4,999.96,SHIPPED,2026-12-17 04:30:26
+4989,Sokha Chan,Laptop Pro 14,1,1599.99,SHIPPED,2026-12-17 04:30:26

@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3550,Maly Heng,Mechanical Keyboard,1,89.0,PENDING,2026-12-17 04:14:25
+3551,Bopha Kim,External SSD 1TB,1,109.99,PENDING,2026-12-17 04:14:25
+3552,Sovann Meas,Laptop Pro 14,2,3199.98,SHIPPED,2026-12-17 04:14:25

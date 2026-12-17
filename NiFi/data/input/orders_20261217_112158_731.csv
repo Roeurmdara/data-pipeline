@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4228,Vanna Lim,Webcam 4K,4,478.0,PAID,2026-12-17 04:21:58
+4229,Sreyneang Tep,MacBook Air M3,1,1199.0,SHIPPED,2026-12-17 04:21:58
+4230,Bopha Kim,Laptop Pro 14,1,1599.99,SHIPPED,2026-12-17 04:21:58

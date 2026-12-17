@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4222,Rithy Keo,USB-C Docking Station,1,79.0,SHIPPED,2026-12-17 04:21:54
+4223,Dara Roeurm,MacBook Air M3,3,3597.0,PAID,2026-12-17 04:21:54
+4224,Rithy Keo,Mechanical Keyboard,1,89.0,PAID,2026-12-17 04:21:54

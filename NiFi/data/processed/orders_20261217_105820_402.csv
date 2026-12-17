@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2107,Vanna Lim,iPad Air,1,599.0,PAID,2026-12-17 03:58:20
+2108,Bopha Kim,MacBook Air M3,2,2398.0,PAID,2026-12-17 03:58:20
+2109,Bopha Kim,27-inch 4K Monitor,1,399.0,PENDING,2026-12-17 03:58:20

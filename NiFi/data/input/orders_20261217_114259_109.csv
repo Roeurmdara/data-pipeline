@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6112,Bopha Kim,Laptop Pro 14,2,3199.98,SHIPPED,2026-12-17 04:42:59
+6113,Bopha Kim,iPhone 16 Pro,1,1099.0,SHIPPED,2026-12-17 04:42:59
+6114,Vanna Lim,Webcam 4K,1,119.5,PENDING,2026-12-17 04:42:59

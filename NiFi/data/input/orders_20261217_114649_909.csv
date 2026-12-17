@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6457,Sokha Chan,Webcam 4K,1,119.5,PENDING,2026-12-17 04:46:49
+6458,Rithy Keo,External SSD 1TB,1,109.99,PAID,2026-12-17 04:46:49
+6459,Sovann Meas,MacBook Air M3,1,1199.0,PAID,2026-12-17 04:46:49

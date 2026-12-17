@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2296,Dara Roeurm,Noise Cancelling Headphones,1,249.99,SHIPPED,2026-12-17 04:00:26
+2297,Dara Roeurm,iPhone 16 Pro,2,2198.0,PENDING,2026-12-17 04:00:26
+2298,Bopha Kim,MacBook Air M3,2,2398.0,SHIPPED,2026-12-17 04:00:26

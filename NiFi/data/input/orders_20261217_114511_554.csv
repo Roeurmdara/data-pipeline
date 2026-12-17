@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6310,Dara Roeurm,Webcam 4K,4,478.0,PAID,2026-12-17 04:45:11
+6311,Sreyneang Tep,Webcam 4K,2,239.0,PENDING,2026-12-17 04:45:11
+6312,Sreyneang Tep,iPad Air,2,1198.0,PAID,2026-12-17 04:45:11

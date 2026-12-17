@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5497,Bopha Kim,Mechanical Keyboard,3,267.0,SHIPPED,2026-12-17 04:36:07
+5498,Vanna Lim,Laptop Pro 14,1,1599.99,PENDING,2026-12-17 04:36:07
+5499,Nita Sok,External SSD 1TB,4,439.96,SHIPPED,2026-12-17 04:36:07

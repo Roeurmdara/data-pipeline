@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6364,Sokha Chan,MacBook Air M3,2,2398.0,SHIPPED,2026-12-17 04:45:47
+6365,Rithy Keo,iPhone 16 Pro,2,2198.0,SHIPPED,2026-12-17 04:45:47
+6366,Sovann Meas,Noise Cancelling Headphones,1,249.99,SHIPPED,2026-12-17 04:45:47

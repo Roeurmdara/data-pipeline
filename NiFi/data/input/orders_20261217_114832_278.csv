@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6610,Rithy Keo,Mechanical Keyboard,1,89.0,PAID,2026-12-17 04:48:32
+6611,Nita Sok,MacBook Air M3,3,3597.0,SHIPPED,2026-12-17 04:48:32
+6612,Rithy Keo,Mechanical Keyboard,1,89.0,SHIPPED,2026-12-17 04:48:32

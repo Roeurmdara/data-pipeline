@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4612,Dara Roeurm,iPad Air,2,1198.0,SHIPPED,2026-12-17 04:26:15
+4613,Maly Heng,USB-C Docking Station,1,79.0,PENDING,2026-12-17 04:26:15
+4614,Dara Roeurm,External SSD 1TB,2,219.98,PENDING,2026-12-17 04:26:15

@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5251,Vanna Lim,Webcam 4K,2,239.0,SHIPPED,2026-12-17 04:33:23
+5252,Dara Roeurm,Laptop Pro 14,1,1599.99,PAID,2026-12-17 04:33:23
+5253,Maly Heng,Noise Cancelling Headphones,4,999.96,PAID,2026-12-17 04:33:23

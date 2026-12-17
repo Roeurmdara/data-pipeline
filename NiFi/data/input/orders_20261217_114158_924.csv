@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6022,Dara Roeurm,iPhone 16 Pro,4,4396.0,PAID,2026-12-17 04:41:58
+6023,Maly Heng,iPad Air,1,599.0,PAID,2026-12-17 04:41:58
+6024,Nita Sok,Noise Cancelling Headphones,2,499.98,PENDING,2026-12-17 04:41:58

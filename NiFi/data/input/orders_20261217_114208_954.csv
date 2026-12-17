@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6037,Nita Sok,iPhone 16 Pro,2,2198.0,PAID,2026-12-17 04:42:08
+6038,Sovann Meas,MacBook Air M3,1,1199.0,PENDING,2026-12-17 04:42:08
+6039,Bopha Kim,iPad Air,2,1198.0,PAID,2026-12-17 04:42:08

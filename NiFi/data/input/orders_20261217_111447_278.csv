@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3583,Rithy Keo,Mechanical Keyboard,2,178.0,PAID,2026-12-17 04:14:47
+3584,Sovann Meas,iPhone 16 Pro,2,2198.0,SHIPPED,2026-12-17 04:14:47
+3585,Maly Heng,Noise Cancelling Headphones,1,249.99,PENDING,2026-12-17 04:14:47

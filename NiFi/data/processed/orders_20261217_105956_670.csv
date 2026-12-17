@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2251,Vanna Lim,Laptop Pro 14,2,3199.98,PENDING,2026-12-17 03:59:56
+2252,Vanna Lim,27-inch 4K Monitor,1,399.0,SHIPPED,2026-12-17 03:59:56
+2253,Maly Heng,Mechanical Keyboard,2,178.0,PENDING,2026-12-17 03:59:56

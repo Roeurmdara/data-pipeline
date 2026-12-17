@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2326,Nita Sok,MacBook Air M3,1,1199.0,PAID,2026-12-17 04:00:46
+2327,Piseth Ouk,27-inch 4K Monitor,1,399.0,PAID,2026-12-17 04:00:46
+2328,Maly Heng,Webcam 4K,1,119.5,PAID,2026-12-17 04:00:46

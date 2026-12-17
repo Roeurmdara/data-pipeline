@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2398,Sreyneang Tep,27-inch 4K Monitor,2,798.0,PENDING,2026-12-17 04:01:34
+2399,Sokha Chan,27-inch 4K Monitor,1,399.0,DELIVERED,2026-12-17 04:01:34
+2400,Sovann Meas,iPhone 16 Pro,3,3297.0,SHIPPED,2026-12-17 04:01:34

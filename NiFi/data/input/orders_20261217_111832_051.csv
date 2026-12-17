@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3919,Nita Sok,Webcam 4K,2,239.0,DELIVERED,2026-12-17 04:18:32
+3920,Sreyneang Tep,Webcam 4K,1,119.5,SHIPPED,2026-12-17 04:18:32
+3921,Sokha Chan,Noise Cancelling Headphones,2,499.98,PAID,2026-12-17 04:18:32

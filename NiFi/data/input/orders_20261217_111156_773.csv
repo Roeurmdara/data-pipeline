@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3328,Dara Roeurm,Mechanical Keyboard,1,89.0,PAID,2026-12-17 04:11:56
+3329,Sreyneang Tep,Laptop Pro 14,1,1599.99,PENDING,2026-12-17 04:11:56
+3330,Sreyneang Tep,MacBook Air M3,4,4796.0,PAID,2026-12-17 04:11:56

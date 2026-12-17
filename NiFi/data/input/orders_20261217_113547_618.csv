@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5467,Nita Sok,Noise Cancelling Headphones,4,999.96,PAID,2026-12-17 04:35:47
+5468,Dara Roeurm,MacBook Air M3,3,3597.0,SHIPPED,2026-12-17 04:35:47
+5469,Rithy Keo,iPhone 16 Pro,1,1099.0,PAID,2026-12-17 04:35:47

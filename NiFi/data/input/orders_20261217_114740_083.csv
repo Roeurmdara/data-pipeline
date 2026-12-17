@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6532,Rithy Keo,USB-C Docking Station,1,79.0,SHIPPED,2026-12-17 04:47:40
+6533,Nita Sok,External SSD 1TB,2,219.98,PAID,2026-12-17 04:47:40
+6534,Maly Heng,USB-C Docking Station,2,158.0,PENDING,2026-12-17 04:47:40

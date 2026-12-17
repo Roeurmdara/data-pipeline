@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3556,Rithy Keo,Mechanical Keyboard,1,89.0,PAID,2026-12-17 04:14:29
+3557,Sovann Meas,Laptop Pro 14,2,3199.98,DELIVERED,2026-12-17 04:14:29
+3558,Bopha Kim,Noise Cancelling Headphones,2,499.98,DELIVERED,2026-12-17 04:14:29

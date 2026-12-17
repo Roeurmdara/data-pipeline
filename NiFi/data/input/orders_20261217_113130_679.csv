@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5083,Vanna Lim,Laptop Pro 14,2,3199.98,SHIPPED,2026-12-17 04:31:30
+5084,Vanna Lim,Noise Cancelling Headphones,1,249.99,SHIPPED,2026-12-17 04:31:30
+5085,Dara Roeurm,Laptop Pro 14,2,3199.98,PENDING,2026-12-17 04:31:30

@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3649,Sokha Chan,MacBook Air M3,1,1199.0,PAID,2026-12-17 04:15:31
+3650,Nita Sok,USB-C Docking Station,1,79.0,PENDING,2026-12-17 04:15:31
+3651,Rithy Keo,External SSD 1TB,2,219.98,SHIPPED,2026-12-17 04:15:31

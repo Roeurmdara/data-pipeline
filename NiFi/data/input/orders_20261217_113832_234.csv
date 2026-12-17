@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5713,Sokha Chan,Noise Cancelling Headphones,3,749.97,PAID,2026-12-17 04:38:32
+5714,Dara Roeurm,MacBook Air M3,1,1199.0,SHIPPED,2026-12-17 04:38:32
+5715,Sokha Chan,USB-C Docking Station,1,79.0,SHIPPED,2026-12-17 04:38:32

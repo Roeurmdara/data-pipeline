@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4714,Dara Roeurm,Noise Cancelling Headphones,1,249.99,PAID,2026-12-17 04:27:23
+4715,Vanna Lim,USB-C Docking Station,2,158.0,PAID,2026-12-17 04:27:23
+4716,Sokha Chan,MacBook Air M3,1,1199.0,SHIPPED,2026-12-17 04:27:23

@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4894,Dara Roeurm,iPhone 16 Pro,2,2198.0,DELIVERED,2026-12-17 04:29:24
+4895,Vanna Lim,MacBook Air M3,1,1199.0,PENDING,2026-12-17 04:29:24
+4896,Nita Sok,MacBook Air M3,2,2398.0,SHIPPED,2026-12-17 04:29:24

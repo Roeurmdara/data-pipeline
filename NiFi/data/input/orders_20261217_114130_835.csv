@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5980,Sreyneang Tep,Mechanical Keyboard,1,89.0,SHIPPED,2026-12-17 04:41:30
+5981,Maly Heng,USB-C Docking Station,3,237.0,DELIVERED,2026-12-17 04:41:30
+5982,Bopha Kim,USB-C Docking Station,3,237.0,PENDING,2026-12-17 04:41:30

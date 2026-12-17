@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6463,Sokha Chan,USB-C Docking Station,1,79.0,DELIVERED,2026-12-17 04:46:53
+6464,Sokha Chan,iPhone 16 Pro,1,1099.0,PAID,2026-12-17 04:46:53
+6465,Sovann Meas,MacBook Air M3,1,1199.0,SHIPPED,2026-12-17 04:46:53

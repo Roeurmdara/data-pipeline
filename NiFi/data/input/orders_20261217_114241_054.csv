@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6085,Rithy Keo,MacBook Air M3,1,1199.0,SHIPPED,2026-12-17 04:42:41
+6086,Piseth Ouk,USB-C Docking Station,3,237.0,PAID,2026-12-17 04:42:41
+6087,Nita Sok,Noise Cancelling Headphones,2,499.98,PAID,2026-12-17 04:42:41

@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6268,Sovann Meas,iPhone 16 Pro,1,1099.0,PAID,2026-12-17 04:44:43
+6269,Maly Heng,MacBook Air M3,1,1199.0,DELIVERED,2026-12-17 04:44:43
+6270,Maly Heng,MacBook Air M3,1,1199.0,PENDING,2026-12-17 04:44:43

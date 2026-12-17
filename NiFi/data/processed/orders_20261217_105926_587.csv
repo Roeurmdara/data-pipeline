@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2206,Dara Roeurm,MacBook Air M3,2,2398.0,PAID,2026-12-17 03:59:26
+2207,Sreyneang Tep,iPad Air,3,1797.0,SHIPPED,2026-12-17 03:59:26
+2208,Sreyneang Tep,Noise Cancelling Headphones,3,749.97,PENDING,2026-12-17 03:59:26

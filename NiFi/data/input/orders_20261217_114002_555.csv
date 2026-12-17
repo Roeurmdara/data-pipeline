@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5848,Piseth Ouk,Laptop Pro 14,2,3199.98,PAID,2026-12-17 04:40:02
+5849,Piseth Ouk,USB-C Docking Station,4,316.0,SHIPPED,2026-12-17 04:40:02
+5850,Rithy Keo,MacBook Air M3,1,1199.0,SHIPPED,2026-12-17 04:40:02

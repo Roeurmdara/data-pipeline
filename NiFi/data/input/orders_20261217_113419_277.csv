@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5335,Nita Sok,External SSD 1TB,4,439.96,PENDING,2026-12-17 04:34:19
+5336,Maly Heng,iPhone 16 Pro,3,3297.0,PENDING,2026-12-17 04:34:19
+5337,Dara Roeurm,MacBook Air M3,1,1199.0,SHIPPED,2026-12-17 04:34:19

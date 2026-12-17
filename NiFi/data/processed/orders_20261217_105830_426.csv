@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2122,Vanna Lim,Mechanical Keyboard,2,178.0,PENDING,2026-12-17 03:58:30
+2123,Vanna Lim,External SSD 1TB,1,109.99,PENDING,2026-12-17 03:58:30
+2124,Sokha Chan,Webcam 4K,2,239.0,PAID,2026-12-17 03:58:30

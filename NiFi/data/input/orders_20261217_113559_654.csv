@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5485,Sokha Chan,USB-C Docking Station,1,79.0,PAID,2026-12-17 04:35:59
+5486,Sovann Meas,iPad Air,2,1198.0,PENDING,2026-12-17 04:35:59
+5487,Bopha Kim,Noise Cancelling Headphones,4,999.96,PENDING,2026-12-17 04:35:59

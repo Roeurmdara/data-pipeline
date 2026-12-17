@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4840,Piseth Ouk,USB-C Docking Station,3,237.0,PENDING,2026-12-17 04:28:48
+4841,Piseth Ouk,MacBook Air M3,2,2398.0,PENDING,2026-12-17 04:28:48
+4842,Nita Sok,Laptop Pro 14,1,1599.99,PAID,2026-12-17 04:28:48

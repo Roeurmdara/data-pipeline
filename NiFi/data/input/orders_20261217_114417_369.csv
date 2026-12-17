@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6229,Dara Roeurm,iPhone 16 Pro,1,1099.0,PAID,2026-12-17 04:44:17
+6230,Piseth Ouk,Webcam 4K,1,119.5,SHIPPED,2026-12-17 04:44:17
+6231,Piseth Ouk,iPhone 16 Pro,1,1099.0,PAID,2026-12-17 04:44:17

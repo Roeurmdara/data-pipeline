@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4660,Nita Sok,iPad Air,4,2396.0,DELIVERED,2026-12-17 04:26:47
+4661,Dara Roeurm,Webcam 4K,3,358.5,SHIPPED,2026-12-17 04:26:47
+4662,Vanna Lim,Noise Cancelling Headphones,1,249.99,PAID,2026-12-17 04:26:47

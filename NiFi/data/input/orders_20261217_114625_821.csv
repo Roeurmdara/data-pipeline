@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6421,Piseth Ouk,MacBook Air M3,1,1199.0,DELIVERED,2026-12-17 04:46:25
+6422,Sovann Meas,USB-C Docking Station,1,79.0,PAID,2026-12-17 04:46:25
+6423,Sokha Chan,27-inch 4K Monitor,1,399.0,PENDING,2026-12-17 04:46:25

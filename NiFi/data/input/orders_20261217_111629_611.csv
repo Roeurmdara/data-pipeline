@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3736,Sreyneang Tep,Laptop Pro 14,2,3199.98,PENDING,2026-12-17 04:16:29
+3737,Sreyneang Tep,USB-C Docking Station,4,316.0,SHIPPED,2026-12-17 04:16:29
+3738,Sokha Chan,27-inch 4K Monitor,4,1596.0,DELIVERED,2026-12-17 04:16:29

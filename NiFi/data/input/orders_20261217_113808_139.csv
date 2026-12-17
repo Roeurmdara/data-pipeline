@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5677,Maly Heng,External SSD 1TB,4,439.96,DELIVERED,2026-12-17 04:38:08
+5678,Dara Roeurm,External SSD 1TB,1,109.99,PENDING,2026-12-17 04:38:08
+5679,Sreyneang Tep,Noise Cancelling Headphones,2,499.98,SHIPPED,2026-12-17 04:38:08

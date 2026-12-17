@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3988,Bopha Kim,iPhone 16 Pro,1,1099.0,PENDING,2026-12-17 04:19:18
+3989,Vanna Lim,Laptop Pro 14,4,6399.96,SHIPPED,2026-12-17 04:19:18
+3990,Nita Sok,MacBook Air M3,1,1199.0,SHIPPED,2026-12-17 04:19:18

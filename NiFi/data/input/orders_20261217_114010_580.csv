@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5860,Rithy Keo,External SSD 1TB,1,109.99,PENDING,2026-12-17 04:40:10
+5861,Vanna Lim,USB-C Docking Station,3,237.0,PAID,2026-12-17 04:40:10
+5862,Bopha Kim,27-inch 4K Monitor,4,1596.0,PENDING,2026-12-17 04:40:10

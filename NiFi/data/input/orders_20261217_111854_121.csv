@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3952,Bopha Kim,Laptop Pro 14,1,1599.99,DELIVERED,2026-12-17 04:18:54
+3953,Piseth Ouk,Laptop Pro 14,1,1599.99,DELIVERED,2026-12-17 04:18:54
+3954,Sreyneang Tep,Noise Cancelling Headphones,1,249.99,PAID,2026-12-17 04:18:54

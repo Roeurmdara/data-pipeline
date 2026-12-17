@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5971,Sovann Meas,iPad Air,2,1198.0,PAID,2026-12-17 04:41:24
+5972,Sovann Meas,External SSD 1TB,1,109.99,PENDING,2026-12-17 04:41:24
+5973,Sovann Meas,Mechanical Keyboard,1,89.0,SHIPPED,2026-12-17 04:41:24

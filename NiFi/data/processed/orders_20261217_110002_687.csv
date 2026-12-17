@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2260,Rithy Keo,Webcam 4K,3,358.5,PAID,2026-12-17 04:00:02
+2261,Bopha Kim,USB-C Docking Station,1,79.0,PAID,2026-12-17 04:00:02
+2262,Sreyneang Tep,Webcam 4K,3,358.5,SHIPPED,2026-12-17 04:00:02

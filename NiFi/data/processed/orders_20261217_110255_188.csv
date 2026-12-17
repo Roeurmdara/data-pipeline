@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2518,Sokha Chan,27-inch 4K Monitor,4,1596.0,DELIVERED,2026-12-17 04:02:55
+2519,Vanna Lim,External SSD 1TB,1,109.99,PENDING,2026-12-17 04:02:55
+2520,Bopha Kim,Webcam 4K,1,119.5,SHIPPED,2026-12-17 04:02:55

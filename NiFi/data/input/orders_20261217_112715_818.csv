@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4702,Rithy Keo,Noise Cancelling Headphones,2,499.98,PENDING,2026-12-17 04:27:15
+4703,Sokha Chan,Noise Cancelling Headphones,1,249.99,SHIPPED,2026-12-17 04:27:15
+4704,Rithy Keo,External SSD 1TB,2,219.98,PENDING,2026-12-17 04:27:15

@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3670,Dara Roeurm,Webcam 4K,1,119.5,PAID,2026-12-17 04:15:45
+3671,Sovann Meas,Laptop Pro 14,2,3199.98,DELIVERED,2026-12-17 04:15:45
+3672,Sokha Chan,USB-C Docking Station,2,158.0,PAID,2026-12-17 04:15:45

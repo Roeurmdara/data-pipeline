@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3949,Sokha Chan,27-inch 4K Monitor,1,399.0,PAID,2026-12-17 04:18:52
+3950,Nita Sok,MacBook Air M3,3,3597.0,PENDING,2026-12-17 04:18:52
+3951,Dara Roeurm,External SSD 1TB,1,109.99,DELIVERED,2026-12-17 04:18:52

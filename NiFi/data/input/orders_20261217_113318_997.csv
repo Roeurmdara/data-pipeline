@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5245,Piseth Ouk,27-inch 4K Monitor,1,399.0,PAID,2026-12-17 04:33:18
+5246,Nita Sok,MacBook Air M3,2,2398.0,PAID,2026-12-17 04:33:18
+5247,Sokha Chan,External SSD 1TB,2,219.98,PENDING,2026-12-17 04:33:18

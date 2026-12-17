@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2140,Dara Roeurm,iPhone 16 Pro,1,1099.0,PAID,2026-12-17 03:58:42
+2141,Rithy Keo,USB-C Docking Station,1,79.0,PENDING,2026-12-17 03:58:42
+2142,Dara Roeurm,MacBook Air M3,1,1199.0,SHIPPED,2026-12-17 03:58:42

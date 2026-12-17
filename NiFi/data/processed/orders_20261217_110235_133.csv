@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2488,Dara Roeurm,Webcam 4K,2,239.0,PAID,2026-12-17 04:02:35
+2489,Nita Sok,iPad Air,1,599.0,PENDING,2026-12-17 04:02:35
+2490,Maly Heng,27-inch 4K Monitor,1,399.0,PENDING,2026-12-17 04:02:35

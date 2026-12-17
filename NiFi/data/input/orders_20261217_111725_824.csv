@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3820,Vanna Lim,External SSD 1TB,2,219.98,PAID,2026-12-17 04:17:25
+3821,Sokha Chan,Mechanical Keyboard,1,89.0,PAID,2026-12-17 04:17:25
+3822,Piseth Ouk,iPad Air,1,599.0,PAID,2026-12-17 04:17:25

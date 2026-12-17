@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3589,Vanna Lim,iPad Air,1,599.0,PENDING,2026-12-17 04:14:51
+3590,Sreyneang Tep,Laptop Pro 14,4,6399.96,SHIPPED,2026-12-17 04:14:51
+3591,Sreyneang Tep,iPad Air,1,599.0,SHIPPED,2026-12-17 04:14:51

@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2080,Nita Sok,MacBook Air M3,1,1199.0,PAID,2026-12-17 03:58:02
+2081,Dara Roeurm,MacBook Air M3,1,1199.0,PENDING,2026-12-17 03:58:02
+2082,Vanna Lim,Webcam 4K,1,119.5,SHIPPED,2026-12-17 03:58:02

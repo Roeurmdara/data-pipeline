@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3742,Sokha Chan,USB-C Docking Station,2,158.0,PENDING,2026-12-17 04:16:33
+3743,Sreyneang Tep,MacBook Air M3,2,2398.0,SHIPPED,2026-12-17 04:16:33
+3744,Sreyneang Tep,Webcam 4K,3,358.5,PENDING,2026-12-17 04:16:33

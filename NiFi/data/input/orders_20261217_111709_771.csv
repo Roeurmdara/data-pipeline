@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3796,Bopha Kim,USB-C Docking Station,1,79.0,PAID,2026-12-17 04:17:09
+3797,Nita Sok,USB-C Docking Station,3,237.0,SHIPPED,2026-12-17 04:17:09
+3798,Maly Heng,iPhone 16 Pro,1,1099.0,SHIPPED,2026-12-17 04:17:09

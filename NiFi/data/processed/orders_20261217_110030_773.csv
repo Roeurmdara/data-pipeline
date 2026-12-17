@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2302,Rithy Keo,MacBook Air M3,1,1199.0,SHIPPED,2026-12-17 04:00:30
+2303,Maly Heng,External SSD 1TB,3,329.97,PAID,2026-12-17 04:00:30
+2304,Bopha Kim,iPad Air,1,599.0,SHIPPED,2026-12-17 04:00:30

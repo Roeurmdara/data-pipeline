@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3841,Rithy Keo,MacBook Air M3,1,1199.0,PAID,2026-12-17 04:17:39
+3842,Vanna Lim,MacBook Air M3,1,1199.0,SHIPPED,2026-12-17 04:17:39
+3843,Maly Heng,iPad Air,4,2396.0,PAID,2026-12-17 04:17:39

@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2146,Sreyneang Tep,Laptop Pro 14,4,6399.96,DELIVERED,2026-12-17 03:58:46
+2147,Vanna Lim,Laptop Pro 14,2,3199.98,SHIPPED,2026-12-17 03:58:46
+2148,Dara Roeurm,iPhone 16 Pro,1,1099.0,PENDING,2026-12-17 03:58:46

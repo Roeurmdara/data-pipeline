@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3658,Maly Heng,27-inch 4K Monitor,1,399.0,PAID,2026-12-17 04:15:37
+3659,Maly Heng,MacBook Air M3,1,1199.0,SHIPPED,2026-12-17 04:15:37
+3660,Piseth Ouk,27-inch 4K Monitor,2,798.0,SHIPPED,2026-12-17 04:15:37

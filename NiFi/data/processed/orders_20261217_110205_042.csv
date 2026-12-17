@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2443,Nita Sok,USB-C Docking Station,1,79.0,PAID,2026-12-17 04:02:05
+2444,Maly Heng,Mechanical Keyboard,1,89.0,PENDING,2026-12-17 04:02:05
+2445,Dara Roeurm,MacBook Air M3,2,2398.0,SHIPPED,2026-12-17 04:02:05

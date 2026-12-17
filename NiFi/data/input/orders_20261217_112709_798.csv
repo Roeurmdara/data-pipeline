@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4693,Maly Heng,iPad Air,2,1198.0,SHIPPED,2026-12-17 04:27:09
+4694,Dara Roeurm,Noise Cancelling Headphones,2,499.98,PENDING,2026-12-17 04:27:09
+4695,Sokha Chan,USB-C Docking Station,4,316.0,SHIPPED,2026-12-17 04:27:09

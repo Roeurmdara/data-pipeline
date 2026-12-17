@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3874,Sovann Meas,MacBook Air M3,1,1199.0,SHIPPED,2026-12-17 04:18:01
+3875,Rithy Keo,MacBook Air M3,1,1199.0,PAID,2026-12-17 04:18:01
+3876,Dara Roeurm,Noise Cancelling Headphones,2,499.98,DELIVERED,2026-12-17 04:18:01

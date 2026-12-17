@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4318,Nita Sok,Webcam 4K,1,119.5,PAID,2026-12-17 04:22:58
+4319,Sreyneang Tep,27-inch 4K Monitor,2,798.0,PENDING,2026-12-17 04:22:58
+4320,Dara Roeurm,Webcam 4K,4,478.0,SHIPPED,2026-12-17 04:22:58

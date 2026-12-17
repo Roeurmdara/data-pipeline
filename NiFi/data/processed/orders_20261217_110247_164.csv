@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2506,Rithy Keo,Webcam 4K,1,119.5,PENDING,2026-12-17 04:02:47
+2507,Dara Roeurm,27-inch 4K Monitor,2,798.0,PAID,2026-12-17 04:02:47
+2508,Sokha Chan,Webcam 4K,2,239.0,SHIPPED,2026-12-17 04:02:47

@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2272,Nita Sok,Laptop Pro 14,2,3199.98,PENDING,2026-12-17 04:00:10
+2273,Rithy Keo,USB-C Docking Station,1,79.0,PAID,2026-12-17 04:00:10
+2274,Sreyneang Tep,MacBook Air M3,2,2398.0,PAID,2026-12-17 04:00:10

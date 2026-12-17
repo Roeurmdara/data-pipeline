@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3643,Sovann Meas,Mechanical Keyboard,2,178.0,PAID,2026-12-17 04:15:27
+3644,Maly Heng,27-inch 4K Monitor,2,798.0,PENDING,2026-12-17 04:15:27
+3645,Bopha Kim,iPad Air,1,599.0,PAID,2026-12-17 04:15:27

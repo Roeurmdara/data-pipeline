@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4408,Nita Sok,External SSD 1TB,1,109.99,PAID,2026-12-17 04:23:59
+4409,Sokha Chan,iPhone 16 Pro,2,2198.0,PAID,2026-12-17 04:23:59
+4410,Bopha Kim,Laptop Pro 14,2,3199.98,PAID,2026-12-17 04:23:59

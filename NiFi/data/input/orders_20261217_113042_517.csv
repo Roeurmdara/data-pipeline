@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5011,Vanna Lim,Mechanical Keyboard,1,89.0,PAID,2026-12-17 04:30:42
+5012,Vanna Lim,Mechanical Keyboard,1,89.0,PENDING,2026-12-17 04:30:42
+5013,Vanna Lim,Noise Cancelling Headphones,1,249.99,PAID,2026-12-17 04:30:42

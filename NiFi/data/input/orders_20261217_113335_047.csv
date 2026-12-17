@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5269,Nita Sok,USB-C Docking Station,2,158.0,SHIPPED,2026-12-17 04:33:35
+5270,Sovann Meas,Laptop Pro 14,2,3199.98,PENDING,2026-12-17 04:33:35
+5271,Bopha Kim,Webcam 4K,4,478.0,PENDING,2026-12-17 04:33:35

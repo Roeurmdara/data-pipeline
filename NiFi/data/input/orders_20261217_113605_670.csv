@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5494,Dara Roeurm,Laptop Pro 14,2,3199.98,PAID,2026-12-17 04:36:05
+5495,Rithy Keo,Mechanical Keyboard,3,267.0,SHIPPED,2026-12-17 04:36:05
+5496,Vanna Lim,Mechanical Keyboard,2,178.0,PENDING,2026-12-17 04:36:05

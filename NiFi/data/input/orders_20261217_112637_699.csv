@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4645,Maly Heng,Laptop Pro 14,2,3199.98,PENDING,2026-12-17 04:26:37
+4646,Vanna Lim,Noise Cancelling Headphones,1,249.99,PENDING,2026-12-17 04:26:37
+4647,Sreyneang Tep,iPad Air,1,599.0,PAID,2026-12-17 04:26:37

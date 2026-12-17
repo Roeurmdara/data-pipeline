@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4567,Rithy Keo,iPhone 16 Pro,1,1099.0,SHIPPED,2026-12-17 04:25:45
+4568,Rithy Keo,MacBook Air M3,1,1199.0,PAID,2026-12-17 04:25:45
+4569,Sokha Chan,Webcam 4K,2,239.0,SHIPPED,2026-12-17 04:25:45

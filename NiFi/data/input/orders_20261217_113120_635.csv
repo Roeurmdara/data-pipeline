@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5068,Bopha Kim,Laptop Pro 14,2,3199.98,PENDING,2026-12-17 04:31:20
+5069,Maly Heng,Noise Cancelling Headphones,2,499.98,SHIPPED,2026-12-17 04:31:20
+5070,Dara Roeurm,27-inch 4K Monitor,3,1197.0,SHIPPED,2026-12-17 04:31:20

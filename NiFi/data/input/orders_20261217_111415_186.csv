@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3535,Vanna Lim,iPad Air,1,599.0,SHIPPED,2026-12-17 04:14:15
+3536,Dara Roeurm,Noise Cancelling Headphones,1,249.99,SHIPPED,2026-12-17 04:14:15
+3537,Bopha Kim,External SSD 1TB,3,329.97,PENDING,2026-12-17 04:14:15

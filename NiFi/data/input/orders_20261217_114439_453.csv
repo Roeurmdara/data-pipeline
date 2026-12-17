@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6262,Vanna Lim,iPhone 16 Pro,2,2198.0,PAID,2026-12-17 04:44:39
+6263,Nita Sok,Webcam 4K,3,358.5,PAID,2026-12-17 04:44:39
+6264,Maly Heng,27-inch 4K Monitor,3,1197.0,PENDING,2026-12-17 04:44:39

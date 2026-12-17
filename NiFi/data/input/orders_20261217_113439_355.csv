@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5365,Rithy Keo,iPad Air,4,2396.0,PENDING,2026-12-17 04:34:39
+5366,Maly Heng,Webcam 4K,3,358.5,SHIPPED,2026-12-17 04:34:39
+5367,Vanna Lim,External SSD 1TB,1,109.99,PENDING,2026-12-17 04:34:39

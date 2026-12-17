@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4123,Sovann Meas,27-inch 4K Monitor,2,798.0,PAID,2026-12-17 04:20:48
+4124,Sokha Chan,Webcam 4K,2,239.0,SHIPPED,2026-12-17 04:20:48
+4125,Nita Sok,iPhone 16 Pro,2,2198.0,PAID,2026-12-17 04:20:48

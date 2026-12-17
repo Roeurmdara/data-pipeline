@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3610,Sokha Chan,Webcam 4K,2,239.0,PENDING,2026-12-17 04:15:05
+3611,Sovann Meas,USB-C Docking Station,3,237.0,PAID,2026-12-17 04:15:05
+3612,Piseth Ouk,Laptop Pro 14,1,1599.99,SHIPPED,2026-12-17 04:15:05

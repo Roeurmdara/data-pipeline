@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4048,Sokha Chan,iPad Air,1,599.0,PENDING,2026-12-17 04:19:58
+4049,Piseth Ouk,iPad Air,4,2396.0,SHIPPED,2026-12-17 04:19:58
+4050,Maly Heng,USB-C Docking Station,3,237.0,PAID,2026-12-17 04:19:58

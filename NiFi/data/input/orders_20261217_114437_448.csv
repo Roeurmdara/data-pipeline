@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6259,Sovann Meas,External SSD 1TB,2,219.98,PENDING,2026-12-17 04:44:37
+6260,Sovann Meas,MacBook Air M3,1,1199.0,SHIPPED,2026-12-17 04:44:37
+6261,Nita Sok,27-inch 4K Monitor,1,399.0,PAID,2026-12-17 04:44:37

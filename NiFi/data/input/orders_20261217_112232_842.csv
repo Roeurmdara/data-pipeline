@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4279,Maly Heng,MacBook Air M3,1,1199.0,PAID,2026-12-17 04:22:32
+4280,Rithy Keo,Webcam 4K,1,119.5,PENDING,2026-12-17 04:22:32
+4281,Sokha Chan,Noise Cancelling Headphones,4,999.96,PAID,2026-12-17 04:22:32

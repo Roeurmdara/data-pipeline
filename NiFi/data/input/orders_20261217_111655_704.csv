@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3775,Maly Heng,Webcam 4K,2,239.0,DELIVERED,2026-12-17 04:16:55
+3776,Rithy Keo,Noise Cancelling Headphones,1,249.99,PENDING,2026-12-17 04:16:55
+3777,Dara Roeurm,iPhone 16 Pro,4,4396.0,PAID,2026-12-17 04:16:55

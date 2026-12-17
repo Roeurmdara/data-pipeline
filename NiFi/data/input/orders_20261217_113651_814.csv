@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5563,Bopha Kim,Webcam 4K,2,239.0,SHIPPED,2026-12-17 04:36:51
+5564,Nita Sok,Laptop Pro 14,1,1599.99,PENDING,2026-12-17 04:36:51
+5565,Nita Sok,Mechanical Keyboard,1,89.0,PENDING,2026-12-17 04:36:51

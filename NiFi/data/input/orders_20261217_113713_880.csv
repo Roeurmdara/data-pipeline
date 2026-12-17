@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5596,Sokha Chan,Mechanical Keyboard,1,89.0,PAID,2026-12-17 04:37:13
+5597,Dara Roeurm,iPad Air,1,599.0,SHIPPED,2026-12-17 04:37:13
+5598,Sreyneang Tep,USB-C Docking Station,2,158.0,PAID,2026-12-17 04:37:13

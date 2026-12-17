@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4252,Dara Roeurm,MacBook Air M3,2,2398.0,SHIPPED,2026-12-17 04:22:14
+4253,Piseth Ouk,27-inch 4K Monitor,1,399.0,PAID,2026-12-17 04:22:14
+4254,Rithy Keo,External SSD 1TB,1,109.99,PENDING,2026-12-17 04:22:14

@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4009,Sreyneang Tep,Mechanical Keyboard,2,178.0,PENDING,2026-12-17 04:19:32
+4010,Nita Sok,MacBook Air M3,2,2398.0,SHIPPED,2026-12-17 04:19:32
+4011,Rithy Keo,External SSD 1TB,2,219.98,PAID,2026-12-17 04:19:32

@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4804,Sokha Chan,External SSD 1TB,3,329.97,PENDING,2026-12-17 04:28:24
+4805,Sreyneang Tep,External SSD 1TB,1,109.99,PENDING,2026-12-17 04:28:24
+4806,Bopha Kim,Laptop Pro 14,3,4799.97,PAID,2026-12-17 04:28:24

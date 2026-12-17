@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6424,Nita Sok,Mechanical Keyboard,1,89.0,PENDING,2026-12-17 04:46:27
+6425,Nita Sok,Laptop Pro 14,2,3199.98,PAID,2026-12-17 04:46:27
+6426,Bopha Kim,Mechanical Keyboard,1,89.0,PAID,2026-12-17 04:46:27

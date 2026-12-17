@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6091,Sreyneang Tep,Mechanical Keyboard,3,267.0,PAID,2026-12-17 04:42:45
+6092,Maly Heng,Mechanical Keyboard,1,89.0,PAID,2026-12-17 04:42:45
+6093,Rithy Keo,Mechanical Keyboard,3,267.0,SHIPPED,2026-12-17 04:42:45

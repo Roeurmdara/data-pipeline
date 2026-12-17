@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5479,Sokha Chan,Mechanical Keyboard,4,356.0,PAID,2026-12-17 04:35:55
+5480,Nita Sok,External SSD 1TB,1,109.99,PAID,2026-12-17 04:35:55
+5481,Piseth Ouk,iPad Air,2,1198.0,SHIPPED,2026-12-17 04:35:55

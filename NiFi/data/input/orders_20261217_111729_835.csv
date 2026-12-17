@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3826,Dara Roeurm,Laptop Pro 14,4,6399.96,SHIPPED,2026-12-17 04:17:29
+3827,Piseth Ouk,External SSD 1TB,1,109.99,PAID,2026-12-17 04:17:29
+3828,Sreyneang Tep,Webcam 4K,2,239.0,PENDING,2026-12-17 04:17:29

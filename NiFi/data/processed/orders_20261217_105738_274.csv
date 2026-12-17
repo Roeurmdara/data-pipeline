@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2044,Piseth Ouk,Noise Cancelling Headphones,1,249.99,PENDING,2026-12-17 03:57:38
+2045,Rithy Keo,Webcam 4K,1,119.5,SHIPPED,2026-12-17 03:57:38
+2046,Rithy Keo,27-inch 4K Monitor,1,399.0,PENDING,2026-12-17 03:57:38

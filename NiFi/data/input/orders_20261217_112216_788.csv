@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4255,Sreyneang Tep,Noise Cancelling Headphones,1,249.99,PAID,2026-12-17 04:22:16
+4256,Nita Sok,External SSD 1TB,1,109.99,PAID,2026-12-17 04:22:16
+4257,Nita Sok,Laptop Pro 14,1,1599.99,SHIPPED,2026-12-17 04:22:16

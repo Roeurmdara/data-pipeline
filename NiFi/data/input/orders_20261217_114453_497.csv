@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6283,Nita Sok,Laptop Pro 14,1,1599.99,PAID,2026-12-17 04:44:53
+6284,Sreyneang Tep,MacBook Air M3,1,1199.0,PAID,2026-12-17 04:44:53
+6285,Piseth Ouk,Mechanical Keyboard,4,356.0,PENDING,2026-12-17 04:44:53

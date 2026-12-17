@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6064,Bopha Kim,Noise Cancelling Headphones,1,249.99,DELIVERED,2026-12-17 04:42:27
+6065,Maly Heng,iPhone 16 Pro,1,1099.0,SHIPPED,2026-12-17 04:42:27
+6066,Rithy Keo,27-inch 4K Monitor,1,399.0,PENDING,2026-12-17 04:42:27

@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5218,Sokha Chan,MacBook Air M3,1,1199.0,PENDING,2026-12-17 04:33:00
+5219,Bopha Kim,iPad Air,1,599.0,PENDING,2026-12-17 04:33:00
+5220,Sreyneang Tep,External SSD 1TB,2,219.98,PAID,2026-12-17 04:33:00

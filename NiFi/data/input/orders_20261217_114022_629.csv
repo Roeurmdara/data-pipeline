@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5878,Maly Heng,Mechanical Keyboard,1,89.0,PAID,2026-12-17 04:40:22
+5879,Dara Roeurm,External SSD 1TB,1,109.99,SHIPPED,2026-12-17 04:40:22
+5880,Maly Heng,External SSD 1TB,1,109.99,PAID,2026-12-17 04:40:22

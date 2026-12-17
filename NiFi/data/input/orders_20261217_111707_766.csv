@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3793,Rithy Keo,USB-C Docking Station,3,237.0,PENDING,2026-12-17 04:17:07
+3794,Rithy Keo,Noise Cancelling Headphones,1,249.99,PENDING,2026-12-17 04:17:07
+3795,Maly Heng,MacBook Air M3,3,3597.0,PAID,2026-12-17 04:17:07

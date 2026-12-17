@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2293,Vanna Lim,MacBook Air M3,1,1199.0,SHIPPED,2026-12-17 04:00:24
+2294,Sovann Meas,Noise Cancelling Headphones,2,499.98,PENDING,2026-12-17 04:00:24
+2295,Sokha Chan,Noise Cancelling Headphones,1,249.99,PENDING,2026-12-17 04:00:24

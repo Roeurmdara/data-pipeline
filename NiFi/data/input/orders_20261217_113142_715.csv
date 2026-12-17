@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5101,Sokha Chan,27-inch 4K Monitor,1,399.0,PAID,2026-12-17 04:31:42
+5102,Bopha Kim,External SSD 1TB,3,329.97,PENDING,2026-12-17 04:31:42
+5103,Sreyneang Tep,Mechanical Keyboard,1,89.0,PENDING,2026-12-17 04:31:42

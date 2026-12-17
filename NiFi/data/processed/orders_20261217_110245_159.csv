@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2503,Nita Sok,External SSD 1TB,3,329.97,PENDING,2026-12-17 04:02:45
+2504,Dara Roeurm,USB-C Docking Station,3,237.0,DELIVERED,2026-12-17 04:02:45
+2505,Nita Sok,USB-C Docking Station,1,79.0,PAID,2026-12-17 04:02:45

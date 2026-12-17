@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6451,Maly Heng,Laptop Pro 14,3,4799.97,PENDING,2026-12-17 04:46:45
+6452,Nita Sok,iPad Air,1,599.0,PAID,2026-12-17 04:46:45
+6453,Maly Heng,Webcam 4K,1,119.5,PAID,2026-12-17 04:46:45

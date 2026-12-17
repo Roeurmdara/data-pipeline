@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3508,Dara Roeurm,iPad Air,1,599.0,SHIPPED,2026-12-17 04:13:57
+3509,Dara Roeurm,Laptop Pro 14,3,4799.97,PENDING,2026-12-17 04:13:57
+3510,Rithy Keo,Mechanical Keyboard,1,89.0,PAID,2026-12-17 04:13:57

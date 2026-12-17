@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5704,Piseth Ouk,Noise Cancelling Headphones,1,249.99,PAID,2026-12-17 04:38:26
+5705,Maly Heng,Mechanical Keyboard,1,89.0,PENDING,2026-12-17 04:38:26
+5706,Nita Sok,Mechanical Keyboard,3,267.0,SHIPPED,2026-12-17 04:38:26

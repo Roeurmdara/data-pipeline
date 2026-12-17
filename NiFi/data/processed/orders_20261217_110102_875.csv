@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2350,Sreyneang Tep,Laptop Pro 14,2,3199.98,PAID,2026-12-17 04:01:02
+2351,Rithy Keo,iPhone 16 Pro,1,1099.0,SHIPPED,2026-12-17 04:01:02
+2352,Sovann Meas,27-inch 4K Monitor,1,399.0,SHIPPED,2026-12-17 04:01:02

@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3385,Maly Heng,Laptop Pro 14,1,1599.99,PAID,2026-12-17 04:12:34
+3386,Bopha Kim,Mechanical Keyboard,2,178.0,SHIPPED,2026-12-17 04:12:34
+3387,Rithy Keo,iPad Air,4,2396.0,PENDING,2026-12-17 04:12:34

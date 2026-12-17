@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2452,Sokha Chan,Noise Cancelling Headphones,1,249.99,DELIVERED,2026-12-17 04:02:11
+2453,Dara Roeurm,External SSD 1TB,1,109.99,SHIPPED,2026-12-17 04:02:11
+2454,Nita Sok,USB-C Docking Station,4,316.0,PAID,2026-12-17 04:02:11

@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4414,Nita Sok,Mechanical Keyboard,4,356.0,PENDING,2026-12-17 04:24:03
+4415,Bopha Kim,MacBook Air M3,4,4796.0,PAID,2026-12-17 04:24:03
+4416,Sovann Meas,Laptop Pro 14,3,4799.97,PENDING,2026-12-17 04:24:03

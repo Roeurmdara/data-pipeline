@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6523,Rithy Keo,Noise Cancelling Headphones,2,499.98,PAID,2026-12-17 04:47:34
+6524,Sokha Chan,Webcam 4K,2,239.0,PENDING,2026-12-17 04:47:34
+6525,Sokha Chan,Laptop Pro 14,2,3199.98,PENDING,2026-12-17 04:47:34

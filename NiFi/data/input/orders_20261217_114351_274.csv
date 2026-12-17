@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6190,Vanna Lim,Noise Cancelling Headphones,3,749.97,PAID,2026-12-17 04:43:51
+6191,Bopha Kim,iPhone 16 Pro,1,1099.0,DELIVERED,2026-12-17 04:43:51
+6192,Sreyneang Tep,Webcam 4K,2,239.0,DELIVERED,2026-12-17 04:43:51

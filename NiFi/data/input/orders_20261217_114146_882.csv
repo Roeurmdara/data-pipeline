@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6004,Maly Heng,Mechanical Keyboard,4,356.0,PENDING,2026-12-17 04:41:46
+6005,Bopha Kim,Webcam 4K,3,358.5,SHIPPED,2026-12-17 04:41:46
+6006,Vanna Lim,External SSD 1TB,4,439.96,PAID,2026-12-17 04:41:46

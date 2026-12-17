@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3463,Maly Heng,iPad Air,2,1198.0,SHIPPED,2026-12-17 04:13:27
+3464,Sokha Chan,USB-C Docking Station,1,79.0,PENDING,2026-12-17 04:13:27
+3465,Bopha Kim,Mechanical Keyboard,1,89.0,PAID,2026-12-17 04:13:27

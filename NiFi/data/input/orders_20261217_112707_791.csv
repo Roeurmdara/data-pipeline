@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4690,Vanna Lim,Laptop Pro 14,3,4799.97,SHIPPED,2026-12-17 04:27:07
+4691,Bopha Kim,Noise Cancelling Headphones,1,249.99,PENDING,2026-12-17 04:27:07
+4692,Vanna Lim,MacBook Air M3,1,1199.0,SHIPPED,2026-12-17 04:27:07

@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5212,Sokha Chan,External SSD 1TB,1,109.99,PENDING,2026-12-17 04:32:56
+5213,Rithy Keo,iPhone 16 Pro,1,1099.0,PAID,2026-12-17 04:32:56
+5214,Sovann Meas,Noise Cancelling Headphones,2,499.98,PENDING,2026-12-17 04:32:56

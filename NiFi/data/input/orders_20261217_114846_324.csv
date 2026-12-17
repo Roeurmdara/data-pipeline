@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+6631,Sovann Meas,Laptop Pro 14,1,1599.99,PENDING,2026-12-17 04:48:46
+6632,Piseth Ouk,Noise Cancelling Headphones,4,999.96,PAID,2026-12-17 04:48:46
+6633,Bopha Kim,USB-C Docking Station,1,79.0,PAID,2026-12-17 04:48:46

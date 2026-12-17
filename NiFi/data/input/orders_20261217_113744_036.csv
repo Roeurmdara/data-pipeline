@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5641,Vanna Lim,Mechanical Keyboard,4,356.0,PAID,2026-12-17 04:37:44
+5642,Piseth Ouk,MacBook Air M3,2,2398.0,SHIPPED,2026-12-17 04:37:44
+5643,Piseth Ouk,iPhone 16 Pro,4,4396.0,PENDING,2026-12-17 04:37:44

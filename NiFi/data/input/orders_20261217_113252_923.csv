@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5206,Rithy Keo,External SSD 1TB,1,109.99,PENDING,2026-12-17 04:32:52
+5207,Nita Sok,USB-C Docking Station,1,79.0,PENDING,2026-12-17 04:32:52
+5208,Piseth Ouk,iPhone 16 Pro,2,2198.0,SHIPPED,2026-12-17 04:32:52

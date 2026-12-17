@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2485,Rithy Keo,External SSD 1TB,1,109.99,PAID,2026-12-17 04:02:33
+2486,Rithy Keo,USB-C Docking Station,1,79.0,PENDING,2026-12-17 04:02:33
+2487,Sokha Chan,MacBook Air M3,2,2398.0,PAID,2026-12-17 04:02:33

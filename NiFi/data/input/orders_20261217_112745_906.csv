@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4747,Bopha Kim,External SSD 1TB,1,109.99,PAID,2026-12-17 04:27:45
+4748,Nita Sok,Noise Cancelling Headphones,2,499.98,PAID,2026-12-17 04:27:45
+4749,Vanna Lim,Mechanical Keyboard,2,178.0,PENDING,2026-12-17 04:27:45

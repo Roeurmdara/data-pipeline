@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+5626,Bopha Kim,External SSD 1TB,1,109.99,PAID,2026-12-17 04:37:33
+5627,Nita Sok,Webcam 4K,2,239.0,PAID,2026-12-17 04:37:33
+5628,Dara Roeurm,Noise Cancelling Headphones,1,249.99,PENDING,2026-12-17 04:37:33

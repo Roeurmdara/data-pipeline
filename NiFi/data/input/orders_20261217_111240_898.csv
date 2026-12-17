@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3394,Bopha Kim,Mechanical Keyboard,1,89.0,SHIPPED,2026-12-17 04:12:40
+3395,Sreyneang Tep,MacBook Air M3,3,3597.0,PENDING,2026-12-17 04:12:40
+3396,Vanna Lim,Webcam 4K,1,119.5,PAID,2026-12-17 04:12:40

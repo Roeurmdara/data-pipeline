@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+3958,Nita Sok,iPhone 16 Pro,2,2198.0,PENDING,2026-12-17 04:18:58
+3959,Sovann Meas,Webcam 4K,1,119.5,PAID,2026-12-17 04:18:58
+3960,Sovann Meas,iPhone 16 Pro,2,2198.0,SHIPPED,2026-12-17 04:18:58

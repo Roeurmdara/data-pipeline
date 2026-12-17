@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+2521,Nita Sok,MacBook Air M3,2,2398.0,SHIPPED,2026-12-17 04:02:57
+2522,Vanna Lim,27-inch 4K Monitor,1,399.0,DELIVERED,2026-12-17 04:02:57
+2523,Rithy Keo,Mechanical Keyboard,1,89.0,PAID,2026-12-17 04:02:57

@@ -1,0 +1,4 @@
+order_id,customer_name,product,quantity,price,status,created_at
+4468,Maly Heng,iPad Air,1,599.0,PENDING,2026-12-17 04:24:39
+4469,Bopha Kim,Mechanical Keyboard,4,356.0,PENDING,2026-12-17 04:24:39
+4470,Bopha Kim,iPad Air,1,599.0,PAID,2026-12-17 04:24:39
