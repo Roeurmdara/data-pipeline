@@ -1,4 +1,0 @@
-order_id,customer_name,product,quantity,price,status,created_at
-4450,Dara Roeurm,iPad Air,1,599.0,PAID,2026-12-17 04:24:27
-4451,Dara Roeurm,Laptop Pro 14,1,1599.99,PENDING,2026-12-17 04:24:27
-4452,Bopha Kim,iPad Air,1,599.0,SHIPPED,2026-12-17 04:24:27

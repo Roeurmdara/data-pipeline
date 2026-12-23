@@ -1,4 +1,0 @@
-order_id,customer_name,product,quantity,price,status,created_at
-5503,Rithy Keo,Laptop Pro 14,1,1599.99,PAID,2026-12-17 04:36:11
-5504,Sokha Chan,Laptop Pro 14,2,3199.98,PAID,2026-12-17 04:36:11
-5505,Sokha Chan,iPhone 16 Pro,3,3297.0,SHIPPED,2026-12-17 04:36:11

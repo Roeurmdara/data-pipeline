@@ -1,4 +1,0 @@
-order_id,customer_name,product,quantity,price,status,created_at
-3577,Sokha Chan,Laptop Pro 14,4,6399.96,PENDING,2026-12-17 04:14:43
-3578,Sokha Chan,USB-C Docking Station,1,79.0,SHIPPED,2026-12-17 04:14:43
-3579,Piseth Ouk,MacBook Air M3,1,1199.0,PAID,2026-12-17 04:14:43

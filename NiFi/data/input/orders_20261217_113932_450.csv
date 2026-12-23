@@ -1,4 +1,0 @@
-order_id,customer_name,product,quantity,price,status,created_at
-5803,Sokha Chan,USB-C Docking Station,1,79.0,PAID,2026-12-17 04:39:32
-5804,Piseth Ouk,MacBook Air M3,2,2398.0,PENDING,2026-12-17 04:39:32
-5805,Vanna Lim,iPad Air,1,599.0,SHIPPED,2026-12-17 04:39:32

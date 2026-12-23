@@ -1,4 +1,0 @@
-order_id,customer_name,product,quantity,price,status,created_at
-5902,Dara Roeurm,MacBook Air M3,1,1199.0,PAID,2026-12-17 04:40:38
-5903,Vanna Lim,Laptop Pro 14,2,3199.98,PAID,2026-12-17 04:40:38
-5904,Piseth Ouk,Mechanical Keyboard,1,89.0,PENDING,2026-12-17 04:40:38

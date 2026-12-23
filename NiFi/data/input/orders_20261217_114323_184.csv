@@ -1,4 +1,0 @@
-order_id,customer_name,product,quantity,price,status,created_at
-6148,Vanna Lim,MacBook Air M3,1,1199.0,SHIPPED,2026-12-17 04:43:23
-6149,Sovann Meas,USB-C Docking Station,1,79.0,PENDING,2026-12-17 04:43:23
-6150,Sovann Meas,Webcam 4K,2,239.0,PAID,2026-12-17 04:43:23

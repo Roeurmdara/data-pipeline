@@ -1,4 +1,0 @@
-order_id,customer_name,product,quantity,price,status,created_at
-5080,Maly Heng,Noise Cancelling Headphones,1,249.99,SHIPPED,2026-12-17 04:31:28
-5081,Maly Heng,iPhone 16 Pro,2,2198.0,PAID,2026-12-17 04:31:28
-5082,Maly Heng,MacBook Air M3,1,1199.0,PENDING,2026-12-17 04:31:28

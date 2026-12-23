@@ -1,4 +1,0 @@
-order_id,customer_name,product,quantity,price,status,created_at
-5056,Sovann Meas,Laptop Pro 14,1,1599.99,PENDING,2026-12-17 04:31:12
-5057,Rithy Keo,iPhone 16 Pro,4,4396.0,PAID,2026-12-17 04:31:12
-5058,Vanna Lim,Laptop Pro 14,1,1599.99,SHIPPED,2026-12-17 04:31:12

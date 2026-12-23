@@ -1,4 +1,0 @@
-order_id,customer_name,product,quantity,price,status,created_at
-5344,Dara Roeurm,MacBook Air M3,2,2398.0,DELIVERED,2026-12-17 04:34:25
-5345,Dara Roeurm,MacBook Air M3,4,4796.0,PAID,2026-12-17 04:34:25
-5346,Nita Sok,External SSD 1TB,1,109.99,PENDING,2026-12-17 04:34:25

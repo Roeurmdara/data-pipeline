@@ -1,4 +1,0 @@
-order_id,customer_name,product,quantity,price,status,created_at
-6223,Vanna Lim,MacBook Air M3,1,1199.0,PAID,2026-12-17 04:44:13
-6224,Vanna Lim,Laptop Pro 14,1,1599.99,PAID,2026-12-17 04:44:13
-6225,Nita Sok,USB-C Docking Station,1,79.0,SHIPPED,2026-12-17 04:44:13

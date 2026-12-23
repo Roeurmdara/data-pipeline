@@ -1,0 +1,66 @@
+services:
+  kafka-exporter:
+    image: danielqsj/kafka-exporter:latest
+    container_name: kafka-exporter
+    command:
+      - "--kafka.server=kafka:29092"
+    networks:
+      - default
+      - debezium_default
+    restart: unless-stopped
+
+  pipeline-exporter:
+    image: python:3.12-slim
+    container_name: pipeline-exporter
+    working_dir: /app
+    volumes:
+      - ./pipeline_exporter.py:/app/pipeline_exporter.py:ro
+    command: ["python", "-u", "/app/pipeline_exporter.py"]
+    environment:
+      DEBEZIUM_URL: http://host.docker.internal:8083
+      AIRFLOW_URL: http://host.docker.internal:8081
+      AIRFLOW_USER: airflow
+      AIRFLOW_PASS: airflow
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
+
+  prometheus:
+    image: prom/prometheus:latest
+    container_name: prometheus
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus-data:/prometheus
+    depends_on:
+      - kafka-exporter
+      - pipeline-exporter
+    restart: unless-stopped
+
+  grafana:
+    image: grafana/grafana:latest
+    container_name: grafana
+    ports:
+      - "3000:3000"
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: admin
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /var/lib/grafana/dashboards/pipeline-monitoring.json
+    volumes:
+      - ./grafana/provisioning/datasources:/etc/grafana/provisioning/datasources:ro
+      - ./grafana/provisioning/dashboards:/etc/grafana/provisioning/dashboards:ro
+      - ./grafana/dashboards:/var/lib/grafana/dashboards:ro
+      - grafana-data:/var/lib/grafana
+    depends_on:
+      - prometheus
+    restart: unless-stopped
+
+volumes:
+  prometheus-data:
+  grafana-data:
+
+networks:
+  debezium_default:
+    external: true

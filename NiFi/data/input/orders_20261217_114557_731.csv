@@ -1,4 +1,0 @@
-order_id,customer_name,product,quantity,price,status,created_at
-6379,Piseth Ouk,External SSD 1TB,2,219.98,DELIVERED,2026-12-17 04:45:57
-6380,Sreyneang Tep,MacBook Air M3,1,1199.0,PAID,2026-12-17 04:45:57
-6381,Bopha Kim,USB-C Docking Station,2,158.0,PAID,2026-12-17 04:45:57

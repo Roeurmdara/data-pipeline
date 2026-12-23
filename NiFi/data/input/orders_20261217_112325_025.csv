@@ -1,4 +1,0 @@
-order_id,customer_name,product,quantity,price,status,created_at
-4357,Dara Roeurm,MacBook Air M3,1,1199.0,PAID,2026-12-17 04:23:25
-4358,Sovann Meas,Webcam 4K,3,358.5,PENDING,2026-12-17 04:23:25
-4359,Bopha Kim,iPhone 16 Pro,1,1099.0,SHIPPED,2026-12-17 04:23:25

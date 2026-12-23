@@ -1,4 +1,0 @@
-order_id,customer_name,product,quantity,price,status,created_at
-4375,Maly Heng,MacBook Air M3,1,1199.0,PAID,2026-12-17 04:23:37
-4376,Sovann Meas,MacBook Air M3,3,3597.0,SHIPPED,2026-12-17 04:23:37
-4377,Piseth Ouk,Mechanical Keyboard,4,356.0,PENDING,2026-12-17 04:23:37
