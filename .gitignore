@@ -1,0 +1,22 @@
+# Secrets & Environment
+.env
+*.env.local
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Runtime Data & Logs
+AirFlow/logs/
+AirFlow/config/simple_auth_passwords.json
+Debezium/csv_to_postgres_demo/orders.csv
+Debezium/csv_to_postgres_demo/*.log
+NiFi/data/input/*.csv
+NiFi/data/processed/*.csv
+NiFi/data/failed/*.csv
+NiFi/data/.last_order_id
+NiFi/drivers/*.jar
+Streamlit/.verify.*

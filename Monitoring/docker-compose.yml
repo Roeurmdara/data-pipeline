@@ -15,12 +15,18 @@ services:
     working_dir: /app
     volumes:
       - ./pipeline_exporter.py:/app/pipeline_exporter.py:ro
-    command: ["python", "-u", "/app/pipeline_exporter.py"]
+    command: ["sh", "-c", "pip install -q psycopg2-binary && python -u /app/pipeline_exporter.py"]
     environment:
-      DEBEZIUM_URL: http://host.docker.internal:8083
-      AIRFLOW_URL: http://host.docker.internal:8081
-      AIRFLOW_USER: airflow
-      AIRFLOW_PASS: airflow
+      DEBEZIUM_URL: ${DEBEZIUM_DOCKER_URL:-http://host.docker.internal:8083}
+      AIRFLOW_URL: ${AIRFLOW_DOCKER_URL:-http://host.docker.internal:8081}
+      AIRFLOW_USER: ${AIRFLOW_WWW_USER:-airflow}
+      AIRFLOW_PASS: ${AIRFLOW_WWW_PASSWORD:?Set AIRFLOW_WWW_PASSWORD in .env}
+      PG_HOST: ${PG_DOCKER_HOST:-host.docker.internal}
+      PG_PORT: ${PG_PORT:-5433}
+      PG_RAW_DB: ${PG_RAW_DB:-kafka}
+      PG_CLEAN_DB: ${PG_CLEAN_DB:-kaf_clean}
+      PG_USER: ${PG_USER:-postgres}
+      PG_PASS: ${PG_PASSWORD:?Set PG_PASSWORD in .env}
     extra_hosts:
       - "host.docker.internal:host-gateway"
     restart: unless-stopped
@@ -44,8 +50,8 @@ services:
     ports:
       - "3000:3000"
     environment:
-      GF_SECURITY_ADMIN_USER: admin
-      GF_SECURITY_ADMIN_PASSWORD: admin
+      GF_SECURITY_ADMIN_USER: ${GRAFANA_ADMIN_USER:-admin}
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:?Set GRAFANA_ADMIN_PASSWORD in .env}
       GF_USERS_ALLOW_SIGN_UP: "false"
       GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /var/lib/grafana/dashboards/pipeline-monitoring.json
     volumes:

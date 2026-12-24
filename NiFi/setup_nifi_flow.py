@@ -1,13 +1,19 @@
 import json
 import ssl
+import sys
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from pathlib import Path
 
-NIFI_API = "https://localhost:8443/nifi-api"
-USERNAME = "admin"
-PASSWORD = "nifiadmin1234"
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from config.env_loader import get_raw_db_config, require_env  # noqa: E402
+
+NIFI_API = require_env("NIFI_API_URL", "https://localhost:8443/nifi-api")
+USERNAME = require_env("NIFI_USER")
+PASSWORD = require_env("NIFI_PASSWORD")
+RAW_DB_DOCKER = get_raw_db_config(in_docker=True)
 
 PG_NAME = "CSV to PostgreSQL Demo"
 
@@ -245,11 +251,11 @@ def main() -> None:
         "org.apache.nifi.dbcp.DBCPConnectionPool",
         "Postgres Kafka DBCP",
         {
-            "Database Connection URL": "jdbc:postgresql://host.docker.internal:5433/kafka",
+            "Database Connection URL": f"jdbc:postgresql://{RAW_DB_DOCKER['host']}:{RAW_DB_DOCKER['port']}/{RAW_DB_DOCKER['dbname']}",
             "Database Driver Class Name": "org.postgresql.Driver",
             "Database Driver Locations": "/opt/nifi/nifi-current/drivers/postgresql.jar",
-            "Database User": "postgres",
-            "Password": "1234",
+            "Database User": RAW_DB_DOCKER["user"],
+            "Password": RAW_DB_DOCKER["password"],
         },
     )
 
@@ -307,7 +313,7 @@ def main() -> None:
     # 4. Start the entire Process Group
     start_process_group(token, pg_id)
     print(f"NiFi flow '{PG_NAME}' is built and RUNNING!")
-    print("Open https://localhost:8443/nifi (admin / nifiadmin1234) and double-click 'CSV to PostgreSQL Demo'.")
+    print("Open https://localhost:8443/nifi (login with NIFI_USER / NIFI_PASSWORD from .env) and double-click 'CSV to PostgreSQL Demo'.")
 
 
 if __name__ == "__main__":

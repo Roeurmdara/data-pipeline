@@ -5303,3 +5303,608 @@ order_id,customer_name,product,quantity,price,status,created_at
 6302,Vanna Lim,MacBook Air M3,1,1199.0,PAID,2026-12-23 07:39:14
 6303,Bopha Kim,iPhone 16 Pro,1,1099.0,PENDING,2026-12-23 07:39:24
 6304,Nita Sok,MacBook Air M3,2,2398.0,PAID,2026-12-23 07:39:34
+6305,Sreyneang Tep,Noise Cancelling Headphones,2,499.98,PENDING,2026-12-23 07:39:44
+6306,Sokha Chan,Noise Cancelling Headphones,1,249.99,PAID,2026-12-23 07:39:54
+6307,Rithy Keo,27-inch 4K Monitor,1,399.0,PAID,2026-12-23 07:40:04
+6308,Lina Chhim,External SSD 1TB,1,109.99,PENDING,2026-12-23 07:40:14
+6309,Sovann Meas,Webcam 4K,2,239.0,SHIPPED,2026-12-23 07:40:24
+6310,Rithy Keo,27-inch 4K Monitor,4,1596.0,SHIPPED,2026-12-23 07:40:34
+6311,Bopha Kim,Webcam 4K,2,239.0,PAID,2026-12-23 07:40:44
+6312,Channara Noun,27-inch 4K Monitor,1,399.0,PAID,2026-12-23 07:40:54
+6313,Rithy Keo,External SSD 1TB,2,219.98,SHIPPED,2026-12-23 07:41:04
+6314,Sovann Meas,Webcam 4K,1,119.5,PAID,2026-12-23 07:41:14
+6315,Lina Chhim,Mechanical Keyboard,1,89.0,PAID,2026-12-23 07:41:24
+6316,Nita Sok,Mechanical Keyboard,3,267.0,PAID,2026-12-23 07:41:34
+6317,Nita Sok,Laptop Pro 14,2,3199.98,PAID,2026-12-23 07:41:44
+6318,Visal Seng,Ergonomic Standing Desk,2,898.0,SHIPPED,2026-12-23 07:41:54
+6319,Maly Heng,External SSD 1TB,2,219.98,DELIVERED,2026-12-23 07:42:04
+6320,Lina Chhim,External SSD 1TB,4,439.96,PENDING,2026-12-23 07:42:14
+6321,Rithy Keo,Webcam 4K,1,119.5,DELIVERED,2026-12-23 07:42:24
+6322,Lina Chhim,Noise Cancelling Headphones,2,499.98,SHIPPED,2026-12-23 07:42:34
+6323,Vanna Lim,Mechanical Keyboard,1,89.0,PENDING,2026-12-23 07:42:44
+6324,Sovann Meas,iPhone 16 Pro,1,1099.0,PENDING,2026-12-23 07:42:54
+6325,Nita Sok,Wireless Mouse,1,29.5,PAID,2026-12-23 07:43:04
+6326,Visal Seng,iPhone 16 Pro,3,3297.0,DELIVERED,2026-12-23 07:43:14
+6327,Dara Roeurm,Laptop Pro 14,3,4799.97,SHIPPED,2026-12-23 07:43:24
+6328,Bopha Kim,Webcam 4K,1,119.5,PENDING,2026-12-23 07:43:34
+6329,Piseth Ouk,Wireless Mouse,2,59.0,PENDING,2026-12-23 07:43:44
+6330,Rithy Keo,iPhone 16 Pro,2,2198.0,PAID,2026-12-23 07:43:54
+6331,Visal Seng,Noise Cancelling Headphones,1,249.99,PENDING,2026-12-23 07:44:04
+6332,Nita Sok,Wireless Mouse,1,29.5,PENDING,2026-12-23 07:44:14
+6333,Sreyneang Tep,Noise Cancelling Headphones,1,249.99,PAID,2026-12-23 07:44:24
+6334,Sokha Chan,Mechanical Keyboard,1,89.0,SHIPPED,2026-12-23 07:44:34
+6335,Bopha Kim,External SSD 1TB,1,109.99,PAID,2026-12-23 07:44:44
+6336,Channara Noun,Laptop Pro 14,4,6399.96,PAID,2026-12-23 07:44:54
+6337,Lina Chhim,Noise Cancelling Headphones,1,249.99,PENDING,2026-12-23 07:45:04
+6338,Vanna Lim,Ergonomic Standing Desk,2,898.0,PENDING,2026-12-23 07:45:14
+6339,Sreyneang Tep,27-inch 4K Monitor,4,1596.0,PENDING,2026-12-23 07:45:24
+6340,Sovann Meas,iPad Air,1,599.0,DELIVERED,2026-12-23 07:45:34
+6341,Sokha Chan,iPad Air,2,1198.0,PAID,2026-12-23 07:45:44
+6342,Channara Noun,Wireless Mouse,4,118.0,PAID,2026-12-23 07:45:54
+6343,Dara Roeurm,iPad Air,2,1198.0,PAID,2026-12-23 07:46:04
+6344,Rithy Keo,Laptop Pro 14,1,1599.99,PAID,2026-12-23 07:46:14
+6345,Visal Seng,Laptop Pro 14,3,4799.97,PENDING,2026-12-23 07:46:24
+6346,dara roeurm,Webcam 4K,4,478.0,DELIVERED,2026/12/23 07:49:18
+6347,  sreyneang tep ,iPad Air  ,2,1198.0,DELIVERED,2026/12/23 07:49:28
+6348,dara roeurm,  MacBook Air M3 ,0,2398.0,Shipped ,2026/12/23 07:49:38
+6349,vanna lim  ,Webcam 4K,1,119.5,Shipped ,2026/12/23 07:49:48
+6350,  nita sok,27-inch 4K Monitor,1,399.0,  SHIPPED,2026/12/23 07:49:58
+6351,  maly heng  ,  iPhone 16 Pro,1,1099.0,DELIVERED,2026/12/23 07:50:08
+6352,piseth ouk,27-inch 4K Monitor,2,798.0, paid,2026/12/23 07:50:18
+6353,vanna lim  ,Noise Cancelling Headphones,3,749.97,DELIVERED,2026/12/23 07:50:28
+6354,  sokha chan  ,  iPhone 16 Pro,2,2198.0,  paid ,2026/12/23 07:50:38
+6355,Sovann Meas,Laptop Pro 14,0,1599.99,Shipped ,2026/12/23 07:50:48
+6356,  nita sok,USB-C Docking Station,1,79.0,  SHIPPED,2026/12/23 07:50:58
+6357,dara roeurm,USB-C Docking Station,1,-55.0,pending,2026/12/23 07:51:08
+6358,vanna lim  ,Webcam 4K,2,239.0, paid,2026/12/23 07:51:18
+6359,dara roeurm,USB-C Docking Station,1,79.0,DELIVERED,2026/12/23 07:51:28
+6360,  nita sok,Webcam 4K,1,119.5,DELIVERED,2026/12/23 07:51:38
+6361,piseth ouk,  Mechanical Keyboard ,1,89.0,Shipped ,2026/12/23 07:51:48
+6362,  nita sok,  MacBook Air M3 ,1,1199.0,pending,2026/12/23 07:51:58
+6363,Rithy Keo,27-inch 4K Monitor,1,399.0, paid,2026/12/23 07:52:08
+6364,  maly heng  ,iPad Air  ,0,599.0, paid,2026/12/23 07:52:18
+6365,vanna lim  ,27-inch 4K Monitor,2,798.0, paid,2026/12/23 07:52:28
+6366,dara roeurm,Noise Cancelling Headphones,1,249.99,DELIVERED,2026/12/23 07:52:38
+6367,Sovann Meas,USB-C Docking Station,1,79.0,  SHIPPED,2026/12/23 07:52:48
+6368,Rithy Keo,External SSD 1TB,4,439.96,DELIVERED,2026/12/23 07:52:58
+6369,piseth ouk,  Mechanical Keyboard ,4,356.0,DELIVERED,2026/12/23 07:53:08
+6370,  BOPHA KIM ,iPad Air  ,0,2396.0,  SHIPPED,2026/12/23 07:53:18
+6371,  nita sok,27-inch 4K Monitor,1,399.0,  SHIPPED,2026/12/23 07:53:28
+6372,vanna lim  ,iPad Air  ,1,599.0,  paid ,2026/12/23 07:53:38
+6373,Sovann Meas,Noise Cancelling Headphones,2,499.98,  paid ,2026/12/23 07:53:48
+6374,  BOPHA KIM ,Laptop Pro 14,2,3199.98,Shipped ,2026/12/23 07:53:58
+6375,dara roeurm,External SSD 1TB,1,109.99,  paid ,2026/12/23 07:54:08
+6376,vanna lim  ,  iPhone 16 Pro,1,1099.0,  SHIPPED,2026/12/23 07:54:18
+6377,  sreyneang tep ,  MacBook Air M3 ,1,1199.0,  SHIPPED,2026/12/23 07:54:28
+6378,  nita sok,iPad Air  ,1,599.0,Shipped ,2026/12/23 07:54:38
+6379,  maly heng  ,External SSD 1TB,4,439.96,Shipped ,2026/12/23 07:54:48
+6380,Rithy Keo,  Mechanical Keyboard ,1,-81.2,  SHIPPED,2026/12/23 07:54:58
+6381,Rithy Keo,Laptop Pro 14,4,6399.96,Shipped ,2026/12/23 07:55:08
+6382,piseth ouk,27-inch 4K Monitor,1,399.0,DELIVERED,2026/12/23 07:55:18
+6383,Rithy Keo,Laptop Pro 14,1,1599.99,pending,2026/12/23 07:55:28
+6384,  maly heng  ,27-inch 4K Monitor,0,399.0,  paid ,2026/12/23 07:55:38
+6385,piseth ouk,  Mechanical Keyboard ,1,-28.78,Shipped ,2026/12/23 07:55:48
+6386,  sokha chan  ,  Mechanical Keyboard ,3,267.0,pending,2026/12/23 07:55:58
+6387,  sokha chan  ,  Mechanical Keyboard ,1,89.0, paid,2026/12/23 07:56:08
+6388,dara roeurm,Laptop Pro 14,1,1599.99,DELIVERED,2026/12/23 07:56:18
+6389,dara roeurm,  MacBook Air M3 ,4,4796.0,  SHIPPED,2026/12/23 07:56:28
+6390,dara roeurm,  MacBook Air M3 ,1,1199.0,DELIVERED,2026/12/23 07:56:38
+6391,  maly heng  ,Noise Cancelling Headphones,2,499.98,pending,2026/12/23 07:56:48
+6392,  nita sok,iPad Air  ,2,1198.0,  paid ,2026/12/23 07:56:58
+6393,  maly heng  ,Laptop Pro 14,1,1599.99,pending,2026/12/23 07:57:09
+6394,dara roeurm,27-inch 4K Monitor,2,798.0,Shipped ,2026/12/23 07:57:19
+6395,  maly heng  ,  MacBook Air M3 ,2,2398.0,pending,2026/12/23 07:57:29
+6396,  nita sok,Webcam 4K,1,119.5,pending,2026/12/23 07:57:39
+6397,  sreyneang tep ,  iPhone 16 Pro,1,1099.0,pending,2026/12/23 07:57:49
+6398,  nita sok,Laptop Pro 14,3,4799.97, paid,2026/12/23 07:57:59
+6399,dara roeurm,Noise Cancelling Headphones,1,249.99,pending,2026/12/23 07:58:09
+6400,  sreyneang tep ,Webcam 4K,0,239.0,Shipped ,2026/12/23 07:58:19
+6401,  sokha chan  ,  MacBook Air M3 ,1,1199.0,  SHIPPED,2026/12/23 07:58:29
+6402,  sreyneang tep ,Laptop Pro 14,1,1599.99,Shipped ,2026/12/23 07:58:39
+6403,  maly heng  ,USB-C Docking Station,3,237.0,  paid ,2026/12/23 07:58:49
+6404,  BOPHA KIM ,Webcam 4K,1,119.5,DELIVERED,2026/12/23 07:58:59
+6405,  BOPHA KIM ,Noise Cancelling Headphones,1,249.99,DELIVERED,2026/12/23 07:59:09
+6406,  sokha chan  ,Noise Cancelling Headphones,3,749.97,DELIVERED,2026/12/23 07:59:19
+6407,  sokha chan  ,USB-C Docking Station,1,79.0,Shipped ,2026/12/23 07:59:29
+6408,  nita sok,Laptop Pro 14,1,1599.99,  paid ,2026/12/23 07:59:39
+6409,piseth ouk,  MacBook Air M3 ,2,2398.0,Shipped ,2026/12/23 07:59:49
+6410,  BOPHA KIM ,Laptop Pro 14,4,6399.96,DELIVERED,2026/12/23 07:59:59
+6411,piseth ouk,iPad Air  ,1,599.0,Shipped ,2026/12/23 08:00:09
+6412,  nita sok,  iPhone 16 Pro,4,4396.0,  paid ,2026/12/23 08:00:19
+6413,piseth ouk,  MacBook Air M3 ,4,4796.0,INVALID_STATUS,2026/12/23 08:00:29
+6414,  sokha chan  ,USB-C Docking Station,1,79.0, paid,2026/12/23 08:00:39
+6415,  BOPHA KIM ,Webcam 4K,0,478.0,pending,2026/12/23 08:00:49
+6416,  sokha chan  ,Noise Cancelling Headphones,1,249.99,INVALID_STATUS,2026/12/23 08:00:59
+6417,piseth ouk,  Mechanical Keyboard ,1,89.0,  SHIPPED,2026/12/23 08:01:09
+6418,Sovann Meas,Webcam 4K,1,119.5, paid,2026/12/23 08:01:19
+6419,  sokha chan  ,USB-C Docking Station,3,237.0,pending,2026/12/23 08:01:29
+6420,piseth ouk,iPad Air  ,2,1198.0,  paid ,2026/12/23 08:01:39
+6421,  sokha chan  ,Laptop Pro 14,2,3199.98, paid,2026/12/23 08:01:49
+6422,  BOPHA KIM ,  MacBook Air M3 ,1,1199.0,Shipped ,2026/12/23 08:01:59
+6423,Sovann Meas,Webcam 4K,1,119.5, paid,2026/12/23 08:02:09
+6424,  BOPHA KIM ,  iPhone 16 Pro,2,2198.0,DELIVERED,2026/12/23 08:02:19
+6425,  nita sok,iPad Air  ,1,599.0,Shipped ,2026/12/23 08:02:29
+6426,vanna lim  ,USB-C Docking Station,1,79.0,Shipped ,2026/12/23 08:02:39
+6427,  BOPHA KIM ,  MacBook Air M3 ,2,2398.0, paid,2026/12/23 08:02:49
+6428,vanna lim  ,Laptop Pro 14,1,1599.99,pending,2026/12/23 08:02:59
+6429,Sovann Meas,  MacBook Air M3 ,4,4796.0,Shipped ,2026/12/23 08:03:09
+6430,  BOPHA KIM ,USB-C Docking Station,1,79.0, paid,2026/12/23 08:03:19
+6431,  sreyneang tep ,External SSD 1TB,1,109.99,  SHIPPED,2026/12/23 08:03:29
+6432,  nita sok,External SSD 1TB,1,109.99,pending,2026/12/23 08:03:39
+6433,  maly heng  ,Noise Cancelling Headphones,2,499.98,pending,2026/12/23 08:03:49
+6434,  BOPHA KIM ,External SSD 1TB,3,329.97,INVALID_STATUS,2026/12/23 08:03:59
+6435,Sovann Meas,27-inch 4K Monitor,2,798.0,Shipped ,2026/12/23 08:04:09
+6436,vanna lim  ,Laptop Pro 14,2,3199.98,INVALID_STATUS,2026/12/23 08:04:19
+6437,  maly heng  ,Laptop Pro 14,2,3199.98,INVALID_STATUS,2026/12/23 08:04:29
+6438,  sreyneang tep ,  Mechanical Keyboard ,1,89.0,  SHIPPED,2026/12/23 08:04:39
+6439,  sreyneang tep ,Webcam 4K,3,358.5,INVALID_STATUS,2026/12/23 08:04:49
+6440,dara roeurm,iPad Air  ,1,599.0, paid,2026/12/23 08:04:59
+6441,vanna lim  ,Webcam 4K,1,119.5,DELIVERED,2026/12/23 08:05:09
+6442,piseth ouk,USB-C Docking Station,1,79.0,DELIVERED,2026/12/23 08:05:19
+6443,  sreyneang tep ,  Mechanical Keyboard ,1,89.0, paid,2026/12/23 08:05:29
+6444,Rithy Keo,  Mechanical Keyboard ,2,178.0,DELIVERED,2026/12/23 08:05:39
+6445,vanna lim  ,iPad Air  ,4,2396.0,  SHIPPED,2026/12/23 08:05:49
+6446,  BOPHA KIM ,Webcam 4K,2,239.0,  SHIPPED,2026/12/23 08:05:59
+6447,  sokha chan  ,USB-C Docking Station,1,79.0,  paid ,2026/12/23 08:06:09
+6448,vanna lim  ,iPad Air  ,3,1797.0,  SHIPPED,2026/12/23 08:06:19
+6449,piseth ouk,  MacBook Air M3 ,1,1199.0,DELIVERED,2026/12/23 08:06:29
+6450,Sovann Meas,  MacBook Air M3 ,2,2398.0, paid,2026/12/23 08:06:39
+6451,  sokha chan  ,  iPhone 16 Pro,1,-49.52,  paid ,2026/12/23 08:06:49
+6452,  nita sok,Noise Cancelling Headphones,0,249.99,Shipped ,2026/12/23 08:06:59
+6453,  sokha chan  ,  MacBook Air M3 ,1,1199.0,  SHIPPED,2026/12/23 08:07:09
+6454,dara roeurm,USB-C Docking Station,3,237.0,  paid ,2026/12/23 08:07:19
+6455,  BOPHA KIM ,Webcam 4K,0,119.5,  paid ,2026/12/23 08:07:30
+6456,piseth ouk,  iPhone 16 Pro,2,2198.0,Shipped ,2026/12/23 08:07:40
+6457,Sovann Meas,  iPhone 16 Pro,0,1099.0,pending,2026/12/23 08:07:50
+6458,piseth ouk,USB-C Docking Station,2,158.0,DELIVERED,2026/12/23 08:08:00
+6459,Sovann Meas,External SSD 1TB,1,109.99,  SHIPPED,2026/12/23 08:08:10
+6460,  sreyneang tep ,External SSD 1TB,1,109.99,DELIVERED,2026/12/23 08:08:20
+6461,  BOPHA KIM ,External SSD 1TB,1,109.99,  paid ,2026/12/23 08:08:30
+6462,  BOPHA KIM ,iPad Air  ,1,599.0, paid,2026/12/23 08:08:40
+6463,  sreyneang tep ,  MacBook Air M3 ,2,2398.0,pending,2026/12/23 08:08:50
+6464,  sreyneang tep ,27-inch 4K Monitor,3,1197.0,  paid ,2026/12/23 08:09:00
+6465,Sovann Meas,Laptop Pro 14,0,6399.96,  paid ,2026/12/23 08:09:10
+6466,Rithy Keo,  iPhone 16 Pro,1,1099.0,pending,2026/12/23 08:09:20
+6467,  nita sok,  iPhone 16 Pro,2,2198.0,Shipped ,2026/12/23 08:09:30
+6468,dara roeurm,27-inch 4K Monitor,1,399.0, paid,2026/12/23 08:09:40
+6469,Sovann Meas,Noise Cancelling Headphones,1,249.99,INVALID_STATUS,2026/12/23 08:09:50
+6470,dara roeurm,iPad Air  ,2,1198.0,  paid ,2026/12/23 08:10:00
+6471,  sreyneang tep ,27-inch 4K Monitor,2,798.0,  SHIPPED,2026/12/23 08:10:10
+6472,  sokha chan  ,Laptop Pro 14,2,3199.98,DELIVERED,2026/12/23 08:10:20
+6473,  BOPHA KIM ,Laptop Pro 14,3,-41.17, paid,2026/12/23 08:10:30
+6474,Rithy Keo,Webcam 4K,1,119.5, paid,2026/12/23 08:10:40
+6475,dara roeurm,Laptop Pro 14,1,1599.99,  SHIPPED,2026/12/23 08:10:50
+6476,piseth ouk,  MacBook Air M3 ,4,4796.0,  paid ,2026/12/23 08:11:00
+6477,piseth ouk,  iPhone 16 Pro,1,1099.0,  SHIPPED,2026/12/23 08:11:10
+6478,  sreyneang tep ,Webcam 4K,1,119.5,  SHIPPED,2026/12/23 08:11:20
+6479,  sreyneang tep ,Laptop Pro 14,1,1599.99, paid,2026/12/23 08:11:30
+6480,  sreyneang tep ,USB-C Docking Station,1,79.0,  paid ,2026/12/23 08:11:40
+6481,  sokha chan  ,Noise Cancelling Headphones,1,249.99, paid,2026/12/23 08:11:50
+6482,vanna lim  ,  iPhone 16 Pro,1,1099.0, paid,2026/12/23 08:12:00
+6483,  maly heng  ,  iPhone 16 Pro,0,1099.0,pending,2026/12/23 08:12:10
+6484,  sreyneang tep ,USB-C Docking Station,1,79.0,  SHIPPED,2026/12/23 08:12:20
+6485,Sovann Meas,  iPhone 16 Pro,1,1099.0,Shipped ,2026/12/23 08:12:30
+6486,dara roeurm,  Mechanical Keyboard ,2,178.0,  SHIPPED,2026/12/23 08:12:40
+6487,Sovann Meas,External SSD 1TB,1,109.99,pending,2026/12/23 08:12:50
+6488,piseth ouk,27-inch 4K Monitor,2,798.0,  paid ,2026/12/23 08:13:00
+6489,dara roeurm,iPad Air  ,3,1797.0,pending,2026/12/23 08:13:10
+6490,Sovann Meas,iPad Air  ,1,599.0,  SHIPPED,2026/12/23 08:13:20
+6491,  sreyneang tep ,  MacBook Air M3 ,3,3597.0,  paid ,2026/12/23 08:13:30
+6492,  nita sok,USB-C Docking Station,4,316.0,pending,2026/12/23 08:13:40
+6493,dara roeurm,External SSD 1TB,1,109.99,DELIVERED,2026/12/23 08:13:50
+6494,dara roeurm,Noise Cancelling Headphones,1,249.99,  SHIPPED,2026/12/23 08:14:00
+6495,  maly heng  ,Webcam 4K,3,358.5,Shipped ,2026/12/23 08:14:10
+6496,  BOPHA KIM ,Noise Cancelling Headphones,4,999.96,Shipped ,2026/12/23 08:14:20
+6497,vanna lim  ,27-inch 4K Monitor,2,798.0,  paid ,2026/12/23 08:14:30
+6498,Sovann Meas,External SSD 1TB,4,439.96,  paid ,2026/12/23 08:14:40
+6499,  BOPHA KIM ,Noise Cancelling Headphones,2,499.98,DELIVERED,2026/12/23 08:14:50
+6500,vanna lim  ,iPad Air  ,3,1797.0, paid,2026/12/23 08:15:00
+6501,  sokha chan  ,USB-C Docking Station,3,237.0, paid,2026/12/23 08:15:10
+6502,  maly heng  ,iPad Air  ,0,599.0, paid,2026/12/23 08:15:20
+6503,dara roeurm,  MacBook Air M3 ,1,1199.0,Shipped ,2026/12/23 08:15:30
+6504,Sovann Meas,External SSD 1TB,3,329.97,pending,2026/12/23 08:15:40
+6505,  sreyneang tep ,27-inch 4K Monitor,1,399.0,Shipped ,2026/12/23 08:15:50
+6506,vanna lim  ,  iPhone 16 Pro,1,1099.0,Shipped ,2026/12/23 08:16:00
+6507,  BOPHA KIM ,Webcam 4K,0,478.0,Shipped ,2026/12/23 08:16:10
+6508,  maly heng  ,  iPhone 16 Pro,2,2198.0,INVALID_STATUS,2026/12/23 08:16:20
+6509,dara roeurm,External SSD 1TB,2,219.98,pending,2026/12/23 08:16:30
+6510,  sreyneang tep ,  iPhone 16 Pro,1,1099.0,  paid ,2026/12/23 08:16:40
+6511,dara roeurm,Noise Cancelling Headphones,2,499.98,  SHIPPED,2026/12/23 08:16:50
+6512,Rithy Keo,iPad Air  ,3,1797.0,DELIVERED,2026/12/23 08:17:00
+6513,  maly heng  ,27-inch 4K Monitor,3,1197.0, paid,2026/12/23 08:17:10
+6514,Rithy Keo,  iPhone 16 Pro,3,3297.0, paid,2026/12/23 08:17:20
+6515,  BOPHA KIM ,  MacBook Air M3 ,1,1199.0,INVALID_STATUS,2026/12/23 08:17:30
+6516,Rithy Keo,Laptop Pro 14,2,3199.98,  SHIPPED,2026/12/23 08:17:40
+6517,vanna lim  ,  iPhone 16 Pro,4,4396.0,  SHIPPED,2026/12/23 08:17:50
+6518,Sovann Meas,  Mechanical Keyboard ,0,356.0,  paid ,2026/12/23 08:18:01
+6519,  maly heng  ,  Mechanical Keyboard ,3,-169.31,  paid ,2026/12/23 08:18:11
+6520,vanna lim  ,27-inch 4K Monitor,3,1197.0, paid,2026/12/23 08:18:21
+6521,  BOPHA KIM ,Webcam 4K,1,119.5,Shipped ,2026/12/23 08:18:31
+6522,  maly heng  ,External SSD 1TB,2,219.98,  SHIPPED,2026/12/23 08:18:41
+6523,  maly heng  ,Noise Cancelling Headphones,2,499.98,  SHIPPED,2026/12/23 08:18:51
+6524,  nita sok,  Mechanical Keyboard ,3,267.0,  paid ,2026/12/23 08:19:01
+6525,Rithy Keo,  Mechanical Keyboard ,2,178.0,DELIVERED,2026/12/23 08:19:11
+6526,  nita sok,  MacBook Air M3 ,1,1199.0,  SHIPPED,2026/12/23 08:19:21
+6527,  maly heng  ,27-inch 4K Monitor,1,399.0,  paid ,2026/12/23 08:19:31
+6528,  nita sok,27-inch 4K Monitor,4,1596.0,  SHIPPED,2026/12/23 08:19:41
+6529,  maly heng  ,Noise Cancelling Headphones,1,249.99, paid,2026/12/23 08:19:51
+6530,  nita sok,External SSD 1TB,4,439.96,  paid ,2026/12/23 08:20:01
+6531,  sreyneang tep ,Webcam 4K,2,239.0, paid,2026/12/23 08:20:11
+6532,  BOPHA KIM ,  iPhone 16 Pro,4,4396.0, paid,2026/12/23 08:20:21
+6533,  sokha chan  ,27-inch 4K Monitor,1,399.0, paid,2026/12/23 08:20:31
+6534,  nita sok,  MacBook Air M3 ,1,1199.0,Shipped ,2026/12/23 08:20:41
+6535,  nita sok,  MacBook Air M3 ,1,1199.0, paid,2026/12/23 08:20:51
+6536,dara roeurm,  iPhone 16 Pro,1,1099.0,Shipped ,2026/12/23 08:21:01
+6537,dara roeurm,  MacBook Air M3 ,3,3597.0,DELIVERED,2026/12/23 08:21:11
+6538,piseth ouk,Noise Cancelling Headphones,1,249.99,  paid ,2026/12/23 08:21:21
+6539,  BOPHA KIM ,External SSD 1TB,3,329.97,Shipped ,2026/12/23 08:21:31
+6540,  maly heng  ,  Mechanical Keyboard ,1,89.0,Shipped ,2026/12/23 08:21:41
+6541,  sreyneang tep ,iPad Air  ,1,599.0,  paid ,2026/12/23 08:21:51
+6542,  sreyneang tep ,Webcam 4K,2,239.0,pending,2026/12/23 08:22:01
+6543,  maly heng  ,  iPhone 16 Pro,3,3297.0,Shipped ,2026/12/23 08:22:11
+6544,  BOPHA KIM ,Laptop Pro 14,1,1599.99,  paid ,2026/12/23 08:22:21
+6545,  BOPHA KIM ,USB-C Docking Station,1,79.0, paid,2026/12/23 08:22:31
+6546,  sokha chan  ,External SSD 1TB,1,109.99,  paid ,2026/12/23 08:22:41
+6547,  sokha chan  ,iPad Air  ,2,1198.0, paid,2026/12/23 08:22:51
+6548,vanna lim  ,  Mechanical Keyboard ,1,89.0,  SHIPPED,2026/12/23 08:23:01
+6549,piseth ouk,Noise Cancelling Headphones,3,749.97, paid,2026/12/23 08:23:11
+6550,Rithy Keo,  MacBook Air M3 ,1,1199.0,  SHIPPED,2026/12/23 08:23:21
+6551,  BOPHA KIM ,USB-C Docking Station,4,316.0,DELIVERED,2026/12/23 08:23:31
+6552,dara roeurm,External SSD 1TB,2,219.98,pending,2026/12/23 08:23:41
+6553,dara roeurm,  Mechanical Keyboard ,2,178.0,DELIVERED,2026/12/23 08:23:51
+6554,  sokha chan  ,27-inch 4K Monitor,2,798.0,DELIVERED,2026/12/23 08:24:01
+6555,piseth ouk,Noise Cancelling Headphones,1,249.99,INVALID_STATUS,2026/12/23 08:24:11
+6556,  BOPHA KIM ,  Mechanical Keyboard ,1,89.0, paid,2026/12/23 08:24:21
+6557,dara roeurm,External SSD 1TB,0,439.96,Shipped ,2026/12/23 08:24:31
+6558,Rithy Keo,Laptop Pro 14,1,1599.99,Shipped ,2026/12/23 08:24:41
+6559,  maly heng  ,Noise Cancelling Headphones,1,249.99,  paid ,2026/12/23 08:24:51
+6560,vanna lim  ,External SSD 1TB,2,219.98,  SHIPPED,2026/12/23 08:25:01
+6561,Rithy Keo,  Mechanical Keyboard ,2,178.0,  paid ,2026/12/23 08:25:11
+6562,dara roeurm,  iPhone 16 Pro,1,1099.0,pending,2026/12/23 08:25:21
+6563,Rithy Keo,Webcam 4K,1,119.5,  SHIPPED,2026/12/23 08:25:31
+6564,  BOPHA KIM ,27-inch 4K Monitor,1,399.0,DELIVERED,2026/12/23 08:25:41
+6565,  nita sok,Noise Cancelling Headphones,1,249.99,  SHIPPED,2026/12/23 08:25:51
+6566,  sreyneang tep ,Laptop Pro 14,3,4799.97,DELIVERED,2026/12/23 08:26:01
+6567,  BOPHA KIM ,Noise Cancelling Headphones,2,499.98,pending,2026/12/23 08:26:11
+6568,  sokha chan  ,27-inch 4K Monitor,1,399.0,Shipped ,2026/12/23 08:26:21
+6569,Rithy Keo,  Mechanical Keyboard ,1,-19.08,Shipped ,2026/12/23 08:26:31
+6570,  sreyneang tep ,iPad Air  ,3,1797.0,pending,2026/12/23 08:26:41
+6571,piseth ouk,Webcam 4K,2,239.0,DELIVERED,2026/12/23 08:26:51
+6572,Rithy Keo,  Mechanical Keyboard ,3,-183.55,  SHIPPED,2026/12/23 08:27:01
+6573,vanna lim  ,Webcam 4K,1,119.5,  SHIPPED,2026/12/23 08:27:11
+6574,Rithy Keo,  MacBook Air M3 ,2,2398.0,Shipped ,2026/12/23 08:27:21
+6575,vanna lim  ,  Mechanical Keyboard ,1,89.0,DELIVERED,2026/12/23 08:27:31
+6576,  BOPHA KIM ,  Mechanical Keyboard ,1,89.0,  SHIPPED,2026/12/23 08:27:41
+6577,piseth ouk,Noise Cancelling Headphones,1,249.99,DELIVERED,2026/12/23 08:27:51
+6578,  nita sok,iPad Air  ,1,599.0,INVALID_STATUS,2026/12/23 08:28:01
+6579,  sreyneang tep ,Laptop Pro 14,1,1599.99,DELIVERED,2026/12/23 08:28:11
+6580,  sokha chan  ,  Mechanical Keyboard ,2,178.0,DELIVERED,2026/12/23 08:28:21
+6581,Rithy Keo,iPad Air  ,2,1198.0,INVALID_STATUS,2026/12/23 08:28:31
+6582,Sovann Meas,External SSD 1TB,1,109.99, paid,2026/12/23 08:28:41
+6583,  BOPHA KIM ,  MacBook Air M3 ,1,1199.0,  SHIPPED,2026/12/23 08:28:52
+6584,  maly heng  ,  Mechanical Keyboard ,4,356.0,  SHIPPED,2026/12/23 08:29:02
+6585,dara roeurm,USB-C Docking Station,1,79.0,DELIVERED,2026/12/23 08:29:12
+6586,  BOPHA KIM ,Webcam 4K,2,239.0, paid,2026/12/23 08:29:22
+6587,  BOPHA KIM ,Webcam 4K,0,119.5,DELIVERED,2026/12/23 08:29:32
+6588,vanna lim  ,Laptop Pro 14,3,4799.97,DELIVERED,2026/12/23 08:29:42
+6589,  nita sok,27-inch 4K Monitor,1,399.0,  SHIPPED,2026/12/23 08:29:52
+6590,  maly heng  ,Laptop Pro 14,3,4799.97, paid,2026/12/23 08:30:08
+6591,  sokha chan  ,  MacBook Air M3 ,2,2398.0,Shipped ,2026/12/23 08:31:11
+6592,vanna lim  ,Laptop Pro 14,0,1599.99, paid,2026/12/23 08:31:21
+6593,  maly heng  ,iPad Air  ,1,599.0,  SHIPPED,2026/12/23 12:49:17
+6594,  sreyneang tep ,  MacBook Air M3 ,1,1199.0,  paid ,2026/12/23 12:49:27
+6595,dara roeurm,  MacBook Air M3 ,1,1199.0,pending,2026/12/23 12:49:37
+6596,  nita sok,USB-C Docking Station,1,79.0, paid,2026/12/23 12:49:47
+6597,  maly heng  ,  Mechanical Keyboard ,1,89.0,  paid ,2026/12/23 12:49:57
+6598,dara roeurm,Noise Cancelling Headphones,2,499.98,DELIVERED,2026/12/23 12:50:07
+6599,Sovann Meas,Laptop Pro 14,1,-190.16,DELIVERED,2026/12/23 12:50:17
+6600,piseth ouk,iPad Air  ,1,599.0,Shipped ,2026/12/23 12:50:27
+6601,  BOPHA KIM ,iPad Air  ,3,1797.0,Shipped ,2026/12/23 12:50:37
+6602,piseth ouk,  iPhone 16 Pro,1,1099.0,Shipped ,2026/12/23 12:50:47
+6603,  nita sok,27-inch 4K Monitor,4,1596.0, paid,2026/12/23 12:50:57
+6604,  sreyneang tep ,iPad Air  ,2,1198.0,  SHIPPED,2026/12/23 12:51:07
+6605,Sovann Meas,USB-C Docking Station,2,158.0,  SHIPPED,2026/12/23 12:51:17
+6606,dara roeurm,  Mechanical Keyboard ,1,89.0,  paid ,2026/12/23 12:51:27
+6607,Sovann Meas,Laptop Pro 14,1,1599.99,Shipped ,2026/12/23 12:51:37
+6608,Rithy Keo,USB-C Docking Station,1,79.0, paid,2026/12/23 12:51:47
+6609,Rithy Keo,  iPhone 16 Pro,1,1099.0,pending,2026/12/23 12:51:57
+6610,Sovann Meas,  MacBook Air M3 ,1,1199.0, paid,2026/12/23 12:52:07
+6611,Rithy Keo,iPad Air  ,1,599.0,  SHIPPED,2026/12/23 12:52:17
+6612,  sreyneang tep ,Noise Cancelling Headphones,1,249.99,  paid ,2026/12/23 12:52:28
+6613,  maly heng  ,USB-C Docking Station,2,158.0,  SHIPPED,2026/12/23 12:52:38
+6614,  sreyneang tep ,iPad Air  ,3,-65.57,pending,2026/12/23 12:52:48
+6615,  nita sok,Laptop Pro 14,1,1599.99,Shipped ,2026/12/23 12:52:58
+6616,piseth ouk,USB-C Docking Station,1,79.0,  paid ,2026/12/23 12:53:08
+6617,  BOPHA KIM ,External SSD 1TB,2,219.98,DELIVERED,2026/12/23 12:53:18
+6618,piseth ouk,Noise Cancelling Headphones,1,-89.14,  SHIPPED,2026/12/23 12:53:28
+6619,  maly heng  ,Noise Cancelling Headphones,1,-57.84,  paid ,2026/12/23 12:53:38
+6620,  BOPHA KIM ,27-inch 4K Monitor,1,399.0, paid,2026/12/23 12:53:48
+6621,  sreyneang tep ,External SSD 1TB,1,109.99,  SHIPPED,2026/12/23 12:53:58
+6622,  nita sok,  iPhone 16 Pro,1,1099.0,Shipped ,2026/12/23 12:54:08
+6623,piseth ouk,Noise Cancelling Headphones,1,249.99,  paid ,2026/12/23 12:54:18
+6624,piseth ouk,  Mechanical Keyboard ,3,267.0,  SHIPPED,2026/12/23 12:54:28
+6625,  sreyneang tep ,Noise Cancelling Headphones,2,499.98,pending,2026/12/23 12:54:38
+6626,dara roeurm,Noise Cancelling Headphones,3,749.97,Shipped ,2026/12/23 12:54:48
+6627,  BOPHA KIM ,Webcam 4K,4,478.0,pending,2026/12/23 12:54:58
+6628,dara roeurm,  iPhone 16 Pro,1,1099.0,  SHIPPED,2026/12/23 12:55:08
+6629,piseth ouk,iPad Air  ,1,599.0,DELIVERED,2026/12/23 12:55:18
+6630,  sreyneang tep ,27-inch 4K Monitor,1,399.0,  SHIPPED,2026/12/23 12:55:28
+6631,  BOPHA KIM ,External SSD 1TB,2,219.98,Shipped ,2026/12/23 12:55:38
+6632,Rithy Keo,27-inch 4K Monitor,1,399.0,  SHIPPED,2026/12/23 12:55:48
+6633,Rithy Keo,Noise Cancelling Headphones,1,249.99, paid,2026/12/23 12:55:58
+6634,  sreyneang tep ,USB-C Docking Station,1,79.0,Shipped ,2026/12/23 12:56:08
+6635,vanna lim  ,  MacBook Air M3 ,1,1199.0,pending,2026/12/23 12:56:18
+6636,  nita sok,Noise Cancelling Headphones,1,249.99,  paid ,2026/12/23 12:56:28
+6637,  maly heng  ,External SSD 1TB,1,109.99,Shipped ,2026/12/23 12:56:38
+6638,vanna lim  ,  Mechanical Keyboard ,1,89.0,  SHIPPED,2026/12/23 12:56:48
+6639,  BOPHA KIM ,  Mechanical Keyboard ,1,89.0, paid,2026/12/23 12:56:58
+6640,  maly heng  ,Laptop Pro 14,1,1599.99,  paid ,2026/12/23 12:57:08
+6641,Rithy Keo,Webcam 4K,3,358.5,INVALID_STATUS,2026/12/23 12:57:18
+6642,piseth ouk,  iPhone 16 Pro,1,1099.0,  SHIPPED,2026/12/23 12:57:28
+6643,vanna lim  ,  MacBook Air M3 ,1,1199.0,  SHIPPED,2026/12/23 12:57:38
+6644,vanna lim  ,Laptop Pro 14,4,6399.96,pending,2026/12/23 12:57:48
+6645,  sreyneang tep ,iPad Air  ,0,599.0,  SHIPPED,2026/12/23 12:57:58
+6646,  maly heng  ,iPad Air  ,2,1198.0,Shipped ,2026/12/23 12:58:08
+6647,Sovann Meas,  Mechanical Keyboard ,2,178.0,  SHIPPED,2026/12/23 12:58:18
+6648,Rithy Keo,External SSD 1TB,1,109.99,  paid ,2026/12/23 12:58:28
+6649,Sovann Meas,iPad Air  ,1,599.0,pending,2026/12/23 12:58:38
+6650,  sokha chan  ,External SSD 1TB,2,219.98, paid,2026/12/23 12:58:48
+6651,vanna lim  ,USB-C Docking Station,1,79.0,  SHIPPED,2026/12/23 12:58:58
+6652,Sovann Meas,Webcam 4K,2,239.0, paid,2026/12/23 12:59:08
+6653,  nita sok,27-inch 4K Monitor,1,399.0, paid,2026/12/23 12:59:18
+6654,Sovann Meas,Noise Cancelling Headphones,3,749.97, paid,2026/12/23 12:59:28
+6655,dara roeurm,Laptop Pro 14,2,3199.98, paid,2026/12/23 12:59:38
+6656,  BOPHA KIM ,iPad Air  ,2,1198.0,Shipped ,2026/12/23 12:59:48
+6657,  sreyneang tep ,Webcam 4K,1,119.5, paid,2026/12/23 12:59:58
+6658,piseth ouk,External SSD 1TB,0,219.98,DELIVERED,2026/12/23 13:00:08
+6659,dara roeurm,  iPhone 16 Pro,1,1099.0,DELIVERED,2026/12/23 13:00:18
+6660,piseth ouk,  Mechanical Keyboard ,1,89.0,  SHIPPED,2026/12/23 13:00:28
+6661,  BOPHA KIM ,Laptop Pro 14,2,3199.98, paid,2026/12/23 13:00:38
+6662,dara roeurm,External SSD 1TB,2,219.98,  paid ,2026/12/23 13:00:48
+6663,  nita sok,Webcam 4K,3,358.5, paid,2026/12/23 13:00:58
+6664,dara roeurm,Laptop Pro 14,1,1599.99,DELIVERED,2026/12/23 13:01:08
+6665,  nita sok,External SSD 1TB,1,109.99, paid,2026/12/23 13:01:18
+6666,vanna lim  ,External SSD 1TB,4,439.96,INVALID_STATUS,2026/12/23 13:01:28
+6667,vanna lim  ,External SSD 1TB,1,109.99,  paid ,2026/12/23 13:01:38
+6668,  maly heng  ,Laptop Pro 14,1,-86.7,Shipped ,2026/12/23 13:01:48
+6669,  BOPHA KIM ,iPad Air  ,2,1198.0,Shipped ,2026/12/23 13:01:58
+6670,  BOPHA KIM ,  iPhone 16 Pro,2,2198.0,DELIVERED,2026/12/23 13:02:08
+6671,Sovann Meas,USB-C Docking Station,3,237.0,  paid ,2026/12/23 13:02:18
+6672,Sovann Meas,  Mechanical Keyboard ,1,89.0,pending,2026/12/23 13:02:28
+6673,vanna lim  ,27-inch 4K Monitor,4,1596.0,  SHIPPED,2026/12/23 13:02:38
+6674,  BOPHA KIM ,Laptop Pro 14,1,1599.99,DELIVERED,2026/12/23 13:02:48
+6675,  sokha chan  ,Webcam 4K,4,478.0,Shipped ,2026/12/23 13:02:58
+6676,Sovann Meas,  MacBook Air M3 ,3,3597.0,pending,2026/12/23 13:03:09
+6677,Rithy Keo,27-inch 4K Monitor,1,399.0,DELIVERED,2026/12/23 13:03:19
+6678,vanna lim  ,  MacBook Air M3 ,2,2398.0,Shipped ,2026/12/23 13:03:29
+6679,vanna lim  ,Noise Cancelling Headphones,0,499.98,  paid ,2026/12/23 13:03:39
+6680,Sovann Meas,USB-C Docking Station,2,158.0,  SHIPPED,2026/12/23 13:03:49
+6681,  sokha chan  ,  iPhone 16 Pro,2,2198.0,  paid ,2026/12/23 13:03:59
+6682,vanna lim  ,27-inch 4K Monitor,1,399.0,  SHIPPED,2026/12/23 13:04:09
+6683,vanna lim  ,External SSD 1TB,2,219.98,INVALID_STATUS,2026/12/23 13:04:19
+6684,vanna lim  ,Webcam 4K,3,358.5,  SHIPPED,2026/12/23 13:04:29
+6685,  maly heng  ,Webcam 4K,1,119.5, paid,2026/12/23 13:04:39
+6686,Sovann Meas,USB-C Docking Station,1,-125.89,  SHIPPED,2026/12/23 13:04:49
+6687,dara roeurm,  MacBook Air M3 ,1,1199.0,  paid ,2026/12/23 13:04:59
+6688,piseth ouk,  Mechanical Keyboard ,1,89.0,pending,2026/12/23 13:05:09
+6689,  maly heng  ,Laptop Pro 14,1,1599.99,pending,2026/12/23 13:05:19
+6690,Sovann Meas,Noise Cancelling Headphones,1,249.99,DELIVERED,2026/12/23 13:05:29
+6691,  nita sok,  iPhone 16 Pro,1,1099.0, paid,2026/12/23 13:05:39
+6692,dara roeurm,27-inch 4K Monitor,1,399.0, paid,2026/12/23 13:05:49
+6693,vanna lim  ,Noise Cancelling Headphones,1,249.99,  SHIPPED,2026/12/23 13:05:59
+6694,vanna lim  ,Webcam 4K,4,478.0,Shipped ,2026/12/23 13:06:09
+6695,Sovann Meas,  iPhone 16 Pro,1,1099.0,INVALID_STATUS,2026/12/23 13:06:19
+6696,vanna lim  ,Webcam 4K,2,239.0,DELIVERED,2026/12/23 13:06:29
+6697,Sovann Meas,  MacBook Air M3 ,3,3597.0, paid,2026/12/23 13:06:39
+6698,dara roeurm,Webcam 4K,1,119.5,Shipped ,2026/12/23 13:06:49
+6699,dara roeurm,  iPhone 16 Pro,1,1099.0,DELIVERED,2026/12/23 13:06:59
+6700,  sokha chan  ,iPad Air  ,2,1198.0,pending,2026/12/23 13:07:09
+6701,  sreyneang tep ,  MacBook Air M3 ,3,3597.0,Shipped ,2026/12/23 13:07:19
+6702,Sovann Meas,USB-C Docking Station,2,158.0,Shipped ,2026/12/23 13:07:29
+6703,  BOPHA KIM ,iPad Air  ,3,1797.0,pending,2026/12/23 13:07:39
+6704,vanna lim  ,  iPhone 16 Pro,2,2198.0,Shipped ,2026/12/23 13:07:49
+6705,  BOPHA KIM ,Laptop Pro 14,1,1599.99,  paid ,2026/12/23 13:07:59
+6706,  BOPHA KIM ,Noise Cancelling Headphones,1,249.99, paid,2026/12/23 13:08:09
+6707,  maly heng  ,Laptop Pro 14,1,1599.99, paid,2026/12/23 13:08:19
+6708,  nita sok,Laptop Pro 14,4,6399.96,Shipped ,2026/12/23 13:08:29
+6709,Rithy Keo,Laptop Pro 14,2,3199.98,  paid ,2026/12/23 13:08:39
+6710,Sovann Meas,Noise Cancelling Headphones,4,999.96,DELIVERED,2026/12/23 13:08:49
+6711,  nita sok,Noise Cancelling Headphones,2,499.98,pending,2026/12/23 13:08:59
+6712,vanna lim  ,External SSD 1TB,1,109.99, paid,2026/12/23 13:09:09
+6713,Rithy Keo,External SSD 1TB,2,219.98,  paid ,2026/12/23 13:09:20
+6714,vanna lim  ,Noise Cancelling Headphones,1,249.99,pending,2026/12/23 13:09:30
+6715,Sovann Meas,Webcam 4K,1,119.5,DELIVERED,2026/12/23 13:09:40
+6716,  maly heng  ,iPad Air  ,2,1198.0, paid,2026/12/23 13:09:50
+6717,  sokha chan  ,External SSD 1TB,1,109.99,  paid ,2026/12/23 13:10:00
+6718,  sreyneang tep ,USB-C Docking Station,1,79.0, paid,2026/12/23 13:10:10
+6719,  nita sok,Laptop Pro 14,4,6399.96,Shipped ,2026/12/23 13:10:20
+6720,piseth ouk,External SSD 1TB,0,109.99,pending,2026/12/23 13:10:30
+6721,  nita sok,iPad Air  ,2,1198.0,Shipped ,2026/12/23 13:10:40
+6722,dara roeurm,USB-C Docking Station,1,79.0,  paid ,2026/12/23 13:10:50
+6723,  nita sok,Noise Cancelling Headphones,2,-49.0,  SHIPPED,2026/12/23 13:11:00
+6724,  nita sok,External SSD 1TB,2,219.98,Shipped ,2026/12/23 13:11:10
+6725,  sokha chan  ,Noise Cancelling Headphones,1,249.99,  SHIPPED,2026/12/23 13:11:20
+6726,piseth ouk,27-inch 4K Monitor,1,399.0, paid,2026/12/23 13:11:30
+6727,piseth ouk,  Mechanical Keyboard ,3,267.0,  paid ,2026/12/23 13:11:40
+6728,Rithy Keo,iPad Air  ,1,599.0,Shipped ,2026/12/23 13:11:50
+6729,  nita sok,Noise Cancelling Headphones,1,249.99, paid,2026/12/23 13:12:00
+6730,  sokha chan  ,Noise Cancelling Headphones,2,499.98,INVALID_STATUS,2026/12/23 13:12:10
+6731,  sreyneang tep ,  Mechanical Keyboard ,1,-198.85,  SHIPPED,2026/12/23 13:12:20
+6732,  sreyneang tep ,Laptop Pro 14,1,1599.99,  SHIPPED,2026/12/23 13:12:30
+6733,  nita sok,iPad Air  ,1,599.0,Shipped ,2026/12/23 13:12:40
+6734,  sreyneang tep ,External SSD 1TB,2,219.98,  SHIPPED,2026/12/23 13:12:50
+6735,  sokha chan  ,USB-C Docking Station,0,316.0,DELIVERED,2026/12/23 13:13:00
+6736,Sovann Meas,  iPhone 16 Pro,2,-42.36,pending,2026/12/23 13:13:10
+6737,dara roeurm,iPad Air  ,1,599.0, paid,2026/12/23 13:13:20
+6738,piseth ouk,  iPhone 16 Pro,1,1099.0,  SHIPPED,2026/12/23 13:13:30
+6739,dara roeurm,Noise Cancelling Headphones,2,499.98,INVALID_STATUS,2026/12/23 13:13:40
+6740,  sreyneang tep ,Laptop Pro 14,2,3199.98,  paid ,2026/12/23 13:13:50
+6741,  sreyneang tep ,USB-C Docking Station,1,79.0,DELIVERED,2026/12/23 13:14:00
+6742,piseth ouk,Webcam 4K,2,239.0,  SHIPPED,2026/12/23 13:14:10
+6743,Sovann Meas,  MacBook Air M3 ,1,1199.0,pending,2026/12/23 13:14:20
+6744,piseth ouk,Webcam 4K,1,119.5,pending,2026/12/23 13:14:30
+6745,dara roeurm,iPad Air  ,1,599.0,  SHIPPED,2026/12/23 13:14:40
+6746,dara roeurm,iPad Air  ,2,1198.0,DELIVERED,2026/12/23 13:14:50
+6747,dara roeurm,  Mechanical Keyboard ,2,178.0,pending,2026/12/23 13:15:00
+6748,vanna lim  ,USB-C Docking Station,2,158.0,DELIVERED,2026/12/23 13:15:10
+6749,  nita sok,27-inch 4K Monitor,1,399.0,Shipped ,2026/12/23 13:15:20
+6750,Sovann Meas,  iPhone 16 Pro,4,4396.0,  SHIPPED,2026/12/23 13:15:31
+6751,  sreyneang tep ,27-inch 4K Monitor,1,399.0,Shipped ,2026/12/23 13:15:41
+6752,  BOPHA KIM ,27-inch 4K Monitor,1,399.0,pending,2026/12/23 13:15:51
+6753,dara roeurm,  iPhone 16 Pro,1,1099.0,DELIVERED,2026/12/23 13:16:01
+6754,Sovann Meas,  iPhone 16 Pro,2,2198.0,pending,2026/12/23 13:16:11
+6755,  nita sok,External SSD 1TB,1,109.99,  paid ,2026/12/23 13:16:21
+6756,piseth ouk,  Mechanical Keyboard ,1,89.0,  paid ,2026/12/23 13:16:31
+6757,Sovann Meas,Laptop Pro 14,2,3199.98,pending,2026/12/23 13:16:41
+6758,  maly heng  ,  MacBook Air M3 ,1,1199.0,pending,2026/12/23 13:16:51
+6759,vanna lim  ,Laptop Pro 14,1,1599.99,  SHIPPED,2026/12/23 13:17:01
+6760,  nita sok,  Mechanical Keyboard ,1,89.0,  paid ,2026/12/23 13:17:11
+6761,Sovann Meas,External SSD 1TB,1,109.99,DELIVERED,2026/12/23 13:17:21
+6762,dara roeurm,  MacBook Air M3 ,2,2398.0,Shipped ,2026/12/23 13:17:31
+6763,  sreyneang tep ,iPad Air  ,1,599.0,  paid ,2026/12/23 13:17:41
+6764,  sokha chan  ,  iPhone 16 Pro,2,2198.0,  paid ,2026/12/23 13:17:51
+6765,  sreyneang tep ,27-inch 4K Monitor,1,399.0,DELIVERED,2026/12/23 13:18:01
+6766,Rithy Keo,27-inch 4K Monitor,1,399.0,  SHIPPED,2026/12/23 13:18:11
+6767,vanna lim  ,External SSD 1TB,2,219.98, paid,2026/12/23 13:18:21
+6768,Rithy Keo,  iPhone 16 Pro,2,2198.0,  SHIPPED,2026/12/23 13:18:31
+6769,  sreyneang tep ,27-inch 4K Monitor,1,399.0,pending,2026/12/23 13:18:41
+6770,  BOPHA KIM ,  MacBook Air M3 ,1,1199.0,DELIVERED,2026/12/23 13:18:51
+6771,  sreyneang tep ,  Mechanical Keyboard ,1,89.0,  SHIPPED,2026/12/23 13:19:01
+6772,  BOPHA KIM ,External SSD 1TB,2,219.98, paid,2026/12/23 13:19:11
+6773,  nita sok,27-inch 4K Monitor,2,798.0,pending,2026/12/23 13:19:21
+6774,  sreyneang tep ,27-inch 4K Monitor,0,798.0,  SHIPPED,2026/12/23 13:19:31
+6775,vanna lim  ,  iPhone 16 Pro,0,1099.0,  SHIPPED,2026/12/23 13:19:41
+6776,Rithy Keo,  Mechanical Keyboard ,4,356.0,pending,2026/12/23 13:19:51
+6777,  sokha chan  ,27-inch 4K Monitor,2,798.0, paid,2026/12/23 13:20:01
+6778,Rithy Keo,External SSD 1TB,3,329.97,Shipped ,2026/12/23 13:20:11
+6779,  BOPHA KIM ,  Mechanical Keyboard ,1,89.0,DELIVERED,2026/12/23 13:20:21
+6780,piseth ouk,USB-C Docking Station,2,158.0,DELIVERED,2026/12/23 13:20:31
+6781,Rithy Keo,  iPhone 16 Pro,1,1099.0,  paid ,2026/12/23 13:20:41
+6782,  BOPHA KIM ,27-inch 4K Monitor,1,399.0, paid,2026/12/23 13:20:51
+6783,  sreyneang tep ,iPad Air  ,4,2396.0,  paid ,2026/12/23 13:21:01
+6784,piseth ouk,External SSD 1TB,1,109.99,pending,2026/12/23 13:21:11
+6785,  nita sok,27-inch 4K Monitor,2,798.0,  paid ,2026/12/23 13:21:21
+6786,piseth ouk,Laptop Pro 14,2,3199.98,  SHIPPED,2026/12/23 13:21:31
+6787,Sovann Meas,  Mechanical Keyboard ,1,89.0,  paid ,2026/12/23 13:21:41
+6788,  sokha chan  ,Webcam 4K,4,478.0, paid,2026/12/23 13:21:51
+6789,vanna lim  ,Laptop Pro 14,4,6399.96,pending,2026/12/23 13:22:01
+6790,  sreyneang tep ,Noise Cancelling Headphones,3,749.97,DELIVERED,2026/12/23 13:22:11
+6791,Rithy Keo,External SSD 1TB,2,219.98,pending,2026/12/23 13:22:21
+6792,Rithy Keo,USB-C Docking Station,2,158.0,Shipped ,2026/12/23 13:22:31
+6793,  maly heng  ,27-inch 4K Monitor,1,399.0,DELIVERED,2026/12/23 13:22:41
+6794,vanna lim  ,  Mechanical Keyboard ,2,178.0,  SHIPPED,2026/12/23 13:22:51
+6795,  maly heng  ,Webcam 4K,1,119.5, paid,2026/12/23 13:23:01
+6796,  sreyneang tep ,27-inch 4K Monitor,2,-70.4,  paid ,2026/12/23 13:23:11
+6797,  nita sok,  MacBook Air M3 ,1,1199.0, paid,2026/12/23 13:23:21
+6798,  sreyneang tep ,iPad Air  ,1,599.0,Shipped ,2026/12/23 13:23:31
+6799,Sovann Meas,External SSD 1TB,2,219.98,DELIVERED,2026/12/23 13:23:41
+6800,  maly heng  ,  iPhone 16 Pro,1,1099.0,Shipped ,2026/12/23 13:23:51
+6801,piseth ouk,  iPhone 16 Pro,1,1099.0,Shipped ,2026/12/23 13:24:01
+6802,  maly heng  ,  MacBook Air M3 ,2,2398.0,Shipped ,2026/12/23 13:24:11
+6803,dara roeurm,Webcam 4K,3,358.5, paid,2026/12/23 13:24:21
+6804,piseth ouk,  Mechanical Keyboard ,1,89.0,  SHIPPED,2026/12/23 13:24:31
+6805,  maly heng  ,  Mechanical Keyboard ,3,267.0,Shipped ,2026/12/23 13:24:41
+6806,Rithy Keo,iPad Air  ,1,599.0,pending,2026/12/23 13:24:51
+6807,dara roeurm,  Mechanical Keyboard ,0,267.0,  SHIPPED,2026/12/23 13:25:01
+6808,  nita sok,External SSD 1TB,1,109.99,  SHIPPED,2026/12/23 13:25:11
+6809,  sreyneang tep ,iPad Air  ,1,599.0,Shipped ,2026/12/23 13:25:21
+6810,  nita sok,Laptop Pro 14,2,3199.98,DELIVERED,2026/12/23 13:25:31
+6811,piseth ouk,Noise Cancelling Headphones,1,249.99, paid,2026/12/23 13:25:42
+6812,  BOPHA KIM ,iPad Air  ,1,599.0,DELIVERED,2026/12/23 13:25:52
+6813,  nita sok,iPad Air  ,1,599.0,  paid ,2026/12/23 13:26:02
+6814,vanna lim  ,USB-C Docking Station,3,237.0,  paid ,2026/12/23 13:26:12
+6815,  sreyneang tep ,External SSD 1TB,1,109.99,  paid ,2026/12/23 13:26:22
+6816,dara roeurm,Noise Cancelling Headphones,2,499.98,pending,2026/12/23 13:26:32
+6817,vanna lim  ,Noise Cancelling Headphones,2,499.98,  SHIPPED,2026/12/23 13:26:42
+6818,  BOPHA KIM ,Noise Cancelling Headphones,1,249.99, paid,2026/12/23 13:26:52
+6819,Sovann Meas,External SSD 1TB,2,219.98,pending,2026/12/23 13:27:02
+6820,piseth ouk,  iPhone 16 Pro,3,3297.0,DELIVERED,2026/12/23 13:27:12
+6821,vanna lim  ,  MacBook Air M3 ,4,-71.18, paid,2026/12/23 13:27:22
+6822,Rithy Keo,USB-C Docking Station,3,237.0,  SHIPPED,2026/12/23 13:27:32
+6823,Rithy Keo,27-inch 4K Monitor,3,1197.0,  SHIPPED,2026/12/23 13:27:42
+6824,vanna lim  ,Laptop Pro 14,3,4799.97,pending,2026/12/23 13:27:52
+6825,  sreyneang tep ,27-inch 4K Monitor,3,1197.0,pending,2026/12/23 13:28:02
+6826,  sreyneang tep ,Noise Cancelling Headphones,1,249.99,  SHIPPED,2026/12/23 13:28:12
+6827,  sokha chan  ,  MacBook Air M3 ,2,2398.0,DELIVERED,2026/12/23 13:28:22
+6828,piseth ouk,Noise Cancelling Headphones,1,249.99,pending,2026/12/23 13:28:32
+6829,piseth ouk,  MacBook Air M3 ,2,2398.0,  paid ,2026/12/23 13:28:42
+6830,dara roeurm,External SSD 1TB,1,109.99,Shipped ,2026/12/23 13:28:52
+6831,dara roeurm,  iPhone 16 Pro,1,1099.0, paid,2026/12/23 13:29:02
+6832,  BOPHA KIM ,External SSD 1TB,3,329.97,DELIVERED,2026/12/23 13:29:12
+6833,  sokha chan  ,USB-C Docking Station,1,79.0,DELIVERED,2026/12/23 13:29:22
+6834,Sovann Meas,Noise Cancelling Headphones,2,499.98,Shipped ,2026/12/23 13:29:32
+6835,  maly heng  ,Noise Cancelling Headphones,1,249.99,DELIVERED,2026/12/23 13:29:42
+6836,  sokha chan  ,27-inch 4K Monitor,1,-135.29,  SHIPPED,2026/12/23 13:29:52
+6837,  sokha chan  ,iPad Air  ,1,599.0,  paid ,2026/12/23 13:30:02
+6838,Rithy Keo,  MacBook Air M3 ,3,3597.0,INVALID_STATUS,2026/12/23 13:30:12
+6839,  maly heng  ,Noise Cancelling Headphones,2,-130.18,  SHIPPED,2026/12/23 13:30:22
+6840,  maly heng  ,Noise Cancelling Headphones,1,249.99,DELIVERED,2026/12/23 13:30:32
+6841,dara roeurm,Laptop Pro 14,2,3199.98,DELIVERED,2026/12/23 13:30:42
+6842,Rithy Keo,Laptop Pro 14,1,1599.99,  SHIPPED,2026/12/23 13:30:52
+6843,  sreyneang tep ,  iPhone 16 Pro,3,3297.0,Shipped ,2026/12/23 13:31:02
+6844,dara roeurm,  iPhone 16 Pro,1,1099.0,DELIVERED,2026/12/23 13:31:12
+6845,Rithy Keo,Webcam 4K,3,358.5,Shipped ,2026/12/23 13:31:22
+6846,  maly heng  ,  MacBook Air M3 ,1,1199.0, paid,2026/12/23 13:31:32
+6847,dara roeurm,  MacBook Air M3 ,1,1199.0,Shipped ,2026/12/23 13:31:42
+6848,  sokha chan  ,  MacBook Air M3 ,1,1199.0,  SHIPPED,2026/12/23 13:31:52
+6849,  sokha chan  ,Laptop Pro 14,1,1599.99, paid,2026/12/23 13:32:02
+6850,  sreyneang tep ,iPad Air  ,3,1797.0,INVALID_STATUS,2026/12/23 13:32:12
+6851,  maly heng  ,External SSD 1TB,1,109.99,Shipped ,2026/12/23 13:32:22
+6852,piseth ouk,Noise Cancelling Headphones,2,499.98,Shipped ,2026/12/23 13:32:32
+6853,  sokha chan  ,iPad Air  ,1,599.0,  paid ,2026/12/23 13:32:42
+6854,  sokha chan  ,Webcam 4K,2,239.0,pending,2026/12/23 13:32:52
+6855,  BOPHA KIM ,External SSD 1TB,3,329.97,pending,2026/12/23 13:33:02
+6856,piseth ouk,  MacBook Air M3 ,3,3597.0,INVALID_STATUS,2026/12/23 13:33:12
+6857,vanna lim  ,Laptop Pro 14,1,1599.99,pending,2026/12/23 13:33:22
+6858,Rithy Keo,iPad Air  ,1,599.0,DELIVERED,2026/12/23 13:33:32
+6859,  nita sok,Noise Cancelling Headphones,2,499.98,  paid ,2026/12/23 13:33:42
+6860,dara roeurm,iPad Air  ,3,1797.0,  SHIPPED,2026/12/23 13:33:52
+6861,  sokha chan  ,External SSD 1TB,1,109.99,DELIVERED,2026/12/23 13:34:02
+6862,piseth ouk,USB-C Docking Station,1,79.0,  SHIPPED,2026/12/23 13:34:12
+6863,vanna lim  ,Laptop Pro 14,4,6399.96,  paid ,2026/12/23 13:34:22
+6864,dara roeurm,  MacBook Air M3 ,1,1199.0, paid,2026/12/23 13:34:32
+6865,  sokha chan  ,  iPhone 16 Pro,2,2198.0,  SHIPPED,2026/12/23 13:34:42
+6866,  nita sok,27-inch 4K Monitor,0,798.0,  SHIPPED,2026/12/23 13:34:52
+6867,  maly heng  ,  MacBook Air M3 ,2,2398.0,pending,2026/12/23 13:35:02
+6868,  nita sok,  Mechanical Keyboard ,1,89.0,DELIVERED,2026/12/23 13:35:12
+6869,Sovann Meas,USB-C Docking Station,2,158.0,  paid ,2026/12/23 13:35:22
+6870,  sreyneang tep ,Webcam 4K,1,119.5,INVALID_STATUS,2026/12/23 13:35:32
+6871,piseth ouk,iPad Air  ,1,599.0,Shipped ,2026/12/23 13:35:42
+6872,Sovann Meas,External SSD 1TB,4,439.96,  paid ,2026/12/23 13:35:52
+6873,  nita sok,External SSD 1TB,0,109.99,DELIVERED,2026/12/23 13:36:02
+6874,  maly heng  ,iPad Air  ,1,599.0,pending,2026/12/23 13:36:12
+6875,Sovann Meas,External SSD 1TB,1,109.99,  paid ,2026/12/23 13:36:22
+6876,Sovann Meas,  Mechanical Keyboard ,1,89.0, paid,2026/12/23 13:36:32
+6877,Rithy Keo,USB-C Docking Station,2,158.0,  SHIPPED,2026/12/23 13:36:42
+6878,  maly heng  ,Noise Cancelling Headphones,2,499.98,Shipped ,2026/12/23 13:36:53
+6879,dara roeurm,  Mechanical Keyboard ,1,89.0,Shipped ,2026/12/23 13:37:03
+6880,Sovann Meas,Laptop Pro 14,2,3199.98,pending,2026/12/23 13:37:13
+6881,  BOPHA KIM ,  MacBook Air M3 ,2,2398.0, paid,2026/12/23 13:37:23
+6882,Rithy Keo,Laptop Pro 14,1,-67.01,  paid ,2026/12/23 13:37:33
+6883,dara roeurm,  Mechanical Keyboard ,2,178.0, paid,2026/12/23 13:37:43
+6884,Sovann Meas,USB-C Docking Station,1,79.0,  SHIPPED,2026/12/23 13:37:53
+6885,  sreyneang tep ,USB-C Docking Station,2,158.0,  SHIPPED,2026/12/23 13:38:03
+6886,  BOPHA KIM ,  iPhone 16 Pro,1,1099.0,pending,2026/12/23 13:38:13
+6887,  sreyneang tep ,Laptop Pro 14,2,3199.98,  SHIPPED,2026/12/23 13:38:23
+6888,Sovann Meas,  iPhone 16 Pro,3,3297.0,Shipped ,2026/12/23 13:38:33
+6889,dara roeurm,USB-C Docking Station,2,158.0, paid,2026/12/23 13:38:43
+6890,  sreyneang tep ,27-inch 4K Monitor,3,1197.0,Shipped ,2026/12/23 13:38:53
+6891,dara roeurm,Laptop Pro 14,3,4799.97,pending,2026/12/23 13:39:03
+6892,  nita sok,USB-C Docking Station,3,237.0,DELIVERED,2026/12/23 13:39:13
+6893,piseth ouk,iPad Air  ,1,599.0,DELIVERED,2026/12/23 13:39:23
+6894,piseth ouk,  MacBook Air M3 ,4,4796.0,DELIVERED,2026/12/23 13:39:33
+6895,  sokha chan  ,External SSD 1TB,1,-39.74,DELIVERED,2026/12/23 13:39:43
+6896,piseth ouk,Webcam 4K,3,358.5, paid,2026/12/23 13:39:53
+6897,  sokha chan  ,External SSD 1TB,1,109.99,  SHIPPED,2026/12/23 13:40:03
+6898,  BOPHA KIM ,  Mechanical Keyboard ,3,267.0,  paid ,2026/12/23 13:40:13
+6899,dara roeurm,External SSD 1TB,2,-194.62,pending,2026/12/23 13:40:23
+6900,  nita sok,Laptop Pro 14,1,1599.99,  paid ,2026/12/23 13:40:33
+6901,  sokha chan  ,27-inch 4K Monitor,1,399.0, paid,2026/12/23 13:40:43
+6902,dara roeurm,Noise Cancelling Headphones,1,249.99, paid,2026/12/23 13:40:53
+6903,  nita sok,  iPhone 16 Pro,1,1099.0, paid,2026/12/23 13:41:03
+6904,  BOPHA KIM ,External SSD 1TB,1,109.99,  SHIPPED,2026/12/23 13:41:13
+6905,  maly heng  ,USB-C Docking Station,2,158.0, paid,2026/12/23 13:41:23
+6906,Sovann Meas,iPad Air  ,1,599.0,  SHIPPED,2026/12/23 13:41:33
+6907,Sovann Meas,27-inch 4K Monitor,2,798.0, paid,2026/12/23 13:41:56
+6908,  BOPHA KIM ,iPad Air  ,1,599.0,  SHIPPED,2026/12/23 13:42:06
+6909,piseth ouk,iPad Air  ,1,599.0,DELIVERED,2026/12/23 13:42:16

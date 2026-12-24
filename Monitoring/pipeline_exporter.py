@@ -3,10 +3,18 @@ import os
 import urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-DEBEZIUM_URL = os.getenv("DEBEZIUM_URL", "http://host.docker.internal:8083")
-AIRFLOW_URL = os.getenv("AIRFLOW_URL", "http://host.docker.internal:8081")
-AIRFLOW_USER = os.getenv("AIRFLOW_USER", "airflow")
-AIRFLOW_PASS = os.getenv("AIRFLOW_PASS", "airflow")
+import psycopg2
+
+DEBEZIUM_URL = os.environ["DEBEZIUM_URL"]
+AIRFLOW_URL = os.environ["AIRFLOW_URL"]
+AIRFLOW_USER = os.environ["AIRFLOW_USER"]
+AIRFLOW_PASS = os.environ["AIRFLOW_PASS"]
+PG_HOST = os.environ["PG_HOST"]
+PG_PORT = int(os.environ["PG_PORT"])
+PG_RAW_DB = os.environ["PG_RAW_DB"]
+PG_CLEAN_DB = os.environ["PG_CLEAN_DB"]
+PG_USER = os.environ["PG_USER"]
+PG_PASS = os.environ["PG_PASS"]
 
 
 def fetch_json(url: str, headers: dict | None = None, data: bytes | None = None, timeout: float = 3.0):
@@ -134,6 +142,53 @@ def collect_airflow_metrics(lines: list[str]) -> None:
     lines.append(f"airflow_dags_active {dags_active}")
 
 
+def collect_postgres_metrics(lines: list[str]) -> None:
+    try:
+        raw_conn = psycopg2.connect(
+            host=PG_HOST, port=PG_PORT, dbname=PG_RAW_DB, user=PG_USER, password=PG_PASS, connect_timeout=3
+        )
+        clean_conn = psycopg2.connect(
+            host=PG_HOST, port=PG_PORT, dbname=PG_CLEAN_DB, user=PG_USER, password=PG_PASS, connect_timeout=3
+        )
+        try:
+            with raw_conn.cursor() as cur:
+                cur.execute("SELECT COUNT(*) FROM public.csv_orders;")
+                raw_cnt = cur.fetchone()[0]
+            with clean_conn.cursor() as cur:
+                cur.execute("SELECT COUNT(*) FROM public.clean_orders;")
+                clean_cnt = cur.fetchone()[0]
+                cur.execute("SELECT COUNT(*) FROM public.rejected_orders;")
+                rej_cnt = cur.fetchone()[0]
+        finally:
+            raw_conn.close()
+            clean_conn.close()
+
+        lag = max(0, raw_cnt - clean_cnt - rej_cnt)
+        rej_rate = round((rej_cnt / raw_cnt) * 100.0, 2) if raw_cnt > 0 else 0.0
+
+        lines.append("# HELP postgres_raw_rows Total rows in postgres_raw (public.csv_orders)")
+        lines.append("# TYPE postgres_raw_rows gauge")
+        lines.append(f"postgres_raw_rows {raw_cnt}")
+
+        lines.append("# HELP postgres_clean_rows Total rows in postgres_clean (public.clean_orders)")
+        lines.append("# TYPE postgres_clean_rows gauge")
+        lines.append(f"postgres_clean_rows {clean_cnt}")
+
+        lines.append("# HELP postgres_rejected_rows Total quarantined rows in public.rejected_orders")
+        lines.append("# TYPE postgres_rejected_rows gauge")
+        lines.append(f"postgres_rejected_rows {rej_cnt}")
+
+        lines.append("# HELP postgres_cleaning_lag Uncleaned raw rows waiting for cleaner")
+        lines.append("# TYPE postgres_cleaning_lag gauge")
+        lines.append(f"postgres_cleaning_lag {lag}")
+
+        lines.append("# HELP postgres_rejection_rate_pct Percentage of raw rows rejected by cleaner")
+        lines.append("# TYPE postgres_rejection_rate_pct gauge")
+        lines.append(f"postgres_rejection_rate_pct {rej_rate}")
+    except Exception:
+        pass
+
+
 class MetricsHandler(BaseHTTPRequestHandler):
     def log_message(self, format, *args):
         return
@@ -146,6 +201,7 @@ class MetricsHandler(BaseHTTPRequestHandler):
         lines: list[str] = []
         collect_debezium_metrics(lines)
         collect_airflow_metrics(lines)
+        collect_postgres_metrics(lines)
         body = ("\n".join(lines) + "\n").encode("utf-8")
         self.send_response(200)
         self.send_header("Content-Type", "text/plain; version=0.0.4; charset=utf-8")

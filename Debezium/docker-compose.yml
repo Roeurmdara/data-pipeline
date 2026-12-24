@@ -23,9 +23,9 @@ services:
     ports:
       - "5432:5432"
     environment:
-      POSTGRES_USER: admin
-      POSTGRES_PASSWORD: password
-      POSTGRES_DB: shopdb
+      POSTGRES_USER: ${SHOP_PG_USER:?Set SHOP_PG_USER in .env}
+      POSTGRES_PASSWORD: ${SHOP_PG_PASSWORD:?Set SHOP_PG_PASSWORD in .env}
+      POSTGRES_DB: ${SHOP_PG_DB:-shopdb}
     command: ["postgres", "-c", "wal_level=logical"]
 
   connect:

@@ -1,0 +1,17 @@
+{
+  "name": "raw-orders-cdc-source",
+  "config": {
+    "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+    "tasks.max": "1",
+    "database.hostname": "${PG_DOCKER_HOST}",
+    "database.port": "${PG_PORT}",
+    "database.user": "${PG_USER}",
+    "database.password": "${PG_PASSWORD}",
+    "database.dbname": "${PG_RAW_DB}",
+    "topic.prefix": "raw_cdc",
+    "table.include.list": "public.csv_orders",
+    "plugin.name": "pgoutput",
+    "slot.name": "debezium_raw_orders_slot",
+    "publication.autocreate.mode": "filtered"
+  }
+}

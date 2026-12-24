@@ -1,21 +1,27 @@
 import argparse
 import json
 import select
+import sys
 from datetime import datetime
+from pathlib import Path
 
 import psycopg2
 import psycopg2.extensions
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from config.env_loader import get_raw_db_config  # noqa: E402
+
 
 def main() -> None:
+    defaults = get_raw_db_config(in_docker=False)
     parser = argparse.ArgumentParser(
         description="Real-time PostgreSQL LISTEN/NOTIFY viewer (zero polling)"
     )
-    parser.add_argument("--host", default="localhost")
-    parser.add_argument("--port", type=int, default=5433)
-    parser.add_argument("--dbname", default="kafka")
-    parser.add_argument("--user", default="postgres")
-    parser.add_argument("--password", default="1234")
+    parser.add_argument("--host", default=defaults["host"])
+    parser.add_argument("--port", type=int, default=defaults["port"])
+    parser.add_argument("--dbname", default=defaults["dbname"])
+    parser.add_argument("--user", default=defaults["user"])
+    parser.add_argument("--password", default=defaults["password"])
     parser.add_argument("--channel", default="order_events")
     args = parser.parse_args()
 
